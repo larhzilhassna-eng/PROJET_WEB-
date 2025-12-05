@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.6.3/css/all.css">
+    <title>solde boox</title>
+    
+</head>
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+    margin: 0;
+    padding: 20px;
+}
+header{
+      background: #8b6b61;
+      color: white;
+      padding: 2rem 0;
+      text-align: center;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+.container{
+      max-width: 100%;
+      margin: 0 auto;
+      padding: 0 20px;
+
+}
+.logo{
+      font-size: 2.8rem;
+      font-weight: bold;
+      margin-bottom: 0.5rem;
+    }
+.tagline{
+    font-style: italic;
+    color: #d7ccc8;
+    font-size: 1.2rem;
+
+}
+nav {
+    background: #6d4c41;
+    padding: 1rem 0;
+}
+        
+ nav ul {
+            display: flex;
+            justify-content: center;
+            list-style: none;
+            gap: 2rem;
+}
+        
+ nav a {
+            color: white;
+            text-decoration: none;
+            padding: 0.5rem 1.2rem;
+            border-radius: 20px;
+            transition: all 0.3s;
+        }
+        
+ nav a:hover {
+            background: #8b6b61;
+            transform: translateY(-2px);
+        }
+
+
+
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: #fff;
+    padding: 12px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    position: relative;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: contain;
+}
+
+.card h3 {
+    font-size: 16px;
+    margin-top: 20px;
+    height: 40px;
+    overflow: hidden;
+}
+
+.price {
+    font-size: 20px;
+    font-weight: bold;
+    color: #111;
+}
+
+.old-price {
+    text-decoration: line-through;
+    color: gray;
+    font-size: 14px;
+}
+
+.discount {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background: #d7d6d3;
+    padding: 4px 8px;
+    font-size: 14px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+video {
+     width: 100%;         
+     max-height: 80vh;      
+     object-fit: cover;    
+     border-radius: 10px;   
+}
+    
+    footer {
+            background: #5d4037;
+            color: white;
+            text-align: center;
+            padding: 2rem 0;
+            margin-top: 3rem;
+        }
+        
+        .social-icons {
+            display: flex;
+            justify-content: center;
+            gap: 1.5rem;
+            margin: 1.5rem 0;
+        }
+        
+        .social-icons a {
+            color: white;
+            font-size: 1.5rem;
+            transition: color 0.3s;
+        }
+        
+        .social-icons a:hover {
+            color: #d7a86e;
+        }
+         @media (max-width: 768px) {
+            nav ul {
+                flex-direction: column;
+                gap: 0.5rem;
+                align-items: center;
+            }
+            
+            .hero h1 {
+                font-size: 2.2rem;
+            }
+            
+            .quote-text {
+                font-size: 1.1rem;
+            }
+        }
+
+</style>
+<body>
+
+<header>
+  <div class="container">
+    <div class="logo"> THE FAHS BOOKS</div>
+    <div class="tagline">Welcome to our site </div>
+  </div>
+</header>
+<nav>
+  <div class="container">
+    <ul>
+      <li><a href="welcome.html">Home</a></li>
+      <li><a href="Mainphilo.html">Philosophy Books</a></li>
+      <li><a href="Fantasy Books.html">Fantasy Books</a></li>
+      <li><a href="Relegious.html">Relegious  Books </a></li>
+      <li><a href="children books.html">Children Books</a></li>
+    </ul>
+  </div>
+</nav>
+
+
+<div class="grid">
+
+    <div class="card">
+        <div class="discount">-21%</div>
+        <img src="https://i.pinimg.com/736x/bb/ce/43/bbce435788e1d5905bcfdd31dba40416.jpg" alt="" title="L’histoire raconte celle de Santiago, un berger d’Andalousie qui a vu en rêve un trésor près des pyramides d’Égypte. Il a suivi son rêve et traversé de nombreuses expériences et aventures, en apprenant de différentes personnes comme le marchand de cristal et l’alchimiste.
+À la fin, il découvre que le trésor était proche de lui depuis le début, et que le véritable trésor était en réalité le voyage et les leçons qu’il a apprises">
+        <h3>L'Alchimiste (Paulo Coelho)</h3>
+        <p class="price">10.00 $</p>
+        <p class="old-price">15.99 $</p>
+    </div>
+
+    <div class="card">
+        <div class="discount">-55%</div>
+        <img src="https://i.pinimg.com/1200x/f5/dd/90/f5dd9060969e9a24420097080eeb3a85.jpg" alt="" title="Les Misérables raconte l’histoire de Jean Valjean, un homme injustement emprisonné qui tente de reconstruire sa vie. En chemin, il aide Fantine et sa fille Cosette tout en affrontant l’injustice et la pauvreté dans une société dure et impitoyable.">
+        <h3>Les Misérables – Victor Hugo</h3>
+        <p class="price">9 $</p>
+        <p class="old-price">20 $</p>
+    </div>
+
+    <div class="card">
+        <div class="discount">-22%</div>
+        <img src="https://i.pinimg.com/1200x/cd/e8/3d/cde83de06b17423332b32848e1cd7cd2.jpg" alt="" title="Germinal montre la vie des mineurs de charbon qui vivent dans la pauvreté et la souffrance, et comment ils décident de faire une grève contre l’exploitation. Le héros, Étienne, les soutient, mais la grève se termine par un échec et de la violence. Il ne reste qu’une lueur d’espoir pour le changement.">
+        <h3>Germinal – Émile Zola</h3>
+        <p class="price">9 $</p>
+        <p class="old-price">15 $</p>
+    </div>
+
+    <div class="card">
+        <div class="discount">-36%</div>
+        <img src="https://i.pinimg.com/1200x/bc/10/45/bc104526e22023192d79d1ff2b9402b3.jpg" alt="" title="Le roman raconte l’histoire de Meursault, un homme qui ne montre aucune émotion et ne s’intéresse à rien. Après avoir tué un homme sur la plage, il est jugé, et la société le condamne parce qu’il ne se comporte pas comme les autres et ne paraît pas “humain”. Le roman montre que la vie est absurde et qu’il n’y a pas de logique claire dans tout cela.">
+        <h3>L’Étranger – Albert Camus</h3>
+        <p class="price">8 $</p>
+        <p class="old-price">15 $</p>
+    </div>
+
+    <div class="card">
+        <div class="discount">-23%</div>
+        <img src="https://i.pinimg.com/736x/ae/86/92/ae8692ff1ca6737538c88b6959dc1c42.jpg" alt="" title="« Le roman tourne autour du personnage d’Emma Bovary, une femme qui rêvait d’une vie romantique, de luxe et de grand bonheur… mais la réalité était très loin de ce qu’elle espérait. »">
+        <h3>Madame Bovary – Gustave Flaubert</h3>
+        <p class="price">7 $</p>
+        <p class="old-price">9 $</p>
+    </div>
+    <div class="card">
+        <div class="discount">-10%</div>
+        <img src="https://i.pinimg.com/736x/5e/3f/f1/5e3ff128a810186156f4c1e46b48223f.jpg" alt="" title="« Le roman raconte l’histoire d’Edmond Dantès, un jeune homme simple, gentil, qui travaille comme marin.
+Il allait épouser la femme qu’il aimait et obtenir une promotion… mais trois personnes jalouses ont comploté pour détruire sa vie. »">
+        <h3>Le Comte de Monte-Cristo – Alexandre Dumas</h3>
+        <p class="price">4 $</p>
+        <p class="old-price">5 $</p>
+    </div>
+        <div class="card">
+        <div class="discount">-23%</div>
+        <img src="https://i.pinimg.com/736x/ef/18/56/ef18568212e84b0a5441f4b5b492da21.jpg" alt="" title="« Le roman tourne autour de Julien Sorel, un jeune homme pauvre mais extrêmement ambitieux, qui cherche à s’élever dans une société française fortement divisée en classes sociales. »">
+        <h3>Le Rouge et le Noir – Stendhal</h3>
+        <p class="price">7 $ </p>
+        <p class="old-price">9.99 $</p>
+    </div>
+    <div class="card">
+        <div class="discount">-10%</div>
+        <img src="https://i.pinimg.com/736x/ba/d7/81/bad781b1a7bc9a2eca4c55f2a72f7251.jpg" alt="" title="Le roman se déroule dans la ville d'Oran, en Algérie, dans les années 1940, lorsqu’une épidémie de peste frappe soudainement et interrompt totalement la vie des habitants.">
+        <h3>La Peste – Albert Camus</h3>
+        <p class="price">4 $</p>
+        <p class="old-price">8.99 $</p>
+    </div>
+
+</div class="vid">
+<video  src="WhatsApp Vidéo 2025-11-23 à 12.32.09_daa3524c.mp4" loop autoplay muted playsinline ></video>
+<h2>English novel</h2>
+<div class="grid">
+
+    <div class="card">
+        <div class="discount">-10%</div>
+        <img src="https://i.pinimg.com/736x/d8/47/6d/d8476d52496198b2790b10d65613458c.jpg" alt="" title="Thomas wakes up in a strange place with a group of boys trapped in a dangerous maze. They have to find a way to escape and face deadly creatures and a mysterious organization conducting experiments on them.">
+        <h3>The Maze Runner</h3>
+        <p class="price">9 $</p>
+        <p class="old-price">12 $</p>
+    </div>
+
+    <div class="card">
+        <div class="discount">-45%</div>
+        <img src="https://i.pinimg.com/736x/47/ec/55/47ec55cb4487080ea75a344228297ad2.jpg" alt="" title="A dark dystopian novel about a dictatorial regime that monitors everything, with deep ideas about freedom and surveillance.">
+        <h3>George Orwell</h3>
+        <p class="price">11 $</p>
+        <p class="old-price">14.55 $</p>
+    </div>
+
+    <div class="card">
+        <div class="discount">-20%</div>
+        <img src="https://i.pinimg.com/736x/1f/6f/7e/1f6f7ec2460dc3e94e68af060c3217eb.jpg" alt="" title="A man is left alone on Mars after an accident and tries to survive using his intelligence and science. It's very thrilling and has a sense of humor.">
+        <h3>The Martian – Andy Weir</h3>
+        <p class="price">7 $</p>
+        <p class="old-price">9 $</p>
+    </div>
+
+    <div class="card">
+        <div class="discount">-36%</div>
+        <img src="https://i.pinimg.com/736x/a8/a7/41/a8a7414875cf84d2f0768d2c1a979dec.jpg" alt="" title="Suddenly, all the adults disappear from the town, leaving only the kids to face strange problems and supernatural powers.">
+        <h3>Gone – Michael Gran</h3>
+        <p class="price">8 $</p>
+        <p class="old-price">15 $</p>
+    </div>
+
+    <div class="card">
+        <div class="discount">-10%</div>
+        <img src="https://i.pinimg.com/1200x/7b/47/7f/7b477fb5b4cd1c1f6dff4a58008e4002.jpg" alt="" title="In Animal Farm, the animals of a farm rebel against their owner to live freely, but over time, the pigs become tyrannical rulers just like humans. The novel symbolizes the Russian Revolution and dictatorship.">
+        <h3>Animal Farm</h3>
+        <p class="price">8 $</p>
+        <p class="old-price">9 $</p>
+    </div>
+    <div class="card">
+        <div class="discount">-10%</div>
+        <img src="https://i.pinimg.com/736x/53/33/4f/53334fc80a12be02195f18d23f7ad46c.jpg" alt="" title="Holden Caulfield, a troubled teenager, runs away from his school and spends days in New York searching for the meaning of life. The novel explores themes of loss, loneliness, and hypocrisy in society.">
+        <h3>The Catcher in the Rye – J.D. Salinger </h3>
+        <p class="price">4 $</p>
+        <p class="old-price">5.99 $</p>
+    </div>
+    <div class="card">
+        <div class="discount">-23%</div>
+        <img src="https://i.pinimg.com/736x/e7/40/31/e7403147128b4541903e4424bb2ee571.jpg" alt="" title="Harry Potter, an orphan boy, discovers he’s a wizard, goes to Hogwarts School, and faces Voldemort, an evil wizard who wants to control the world.">
+        <h3>Harry Potter series – J.K. Rowling </h3>
+        <p class="price">9 $</p>
+        <p class="old-price">12 $</p>
+    </div>
+    <div class="card">
+        <div class="discount">-10%</div>
+        <img src="https://i.pinimg.com/1200x/cd/f3/0f/cdf30f4f12fc2947714cf5e2dcaaed67.jpg" alt="" title="A story about the love between two young people with cancer, who face pain and hope together, and learn to live life despite the hardships.">
+        <h3>The Fault in Our Stars – John Green</h3>
+        <p class="price">8 $</p>
+        <p class="old-price">10 $</p>
+        
+    </div>
+    </div class="vid">
+    <video  src="https://v1.pinimg.com/videos/mc/expMp4/89/4c/d3/894cd317effec659669ce36be611c390_t1.mp4" loop autoplay muted playsinline ></video>
+    <h2>Arabic novel</h2>
+    <div class="grid">
+
+    <div class="card">
+        <div class="discount">-10%</div>
+        <img src="https://i.pinimg.com/736x/35/19/52/35195240a535b32fa5b3707543ce74d9.jpg" alt="" title="يحكي المرزوقي معاناته في سجن تزمامارت، حيث عاش سنوات طويلة في ظلام وجوع ومرض، وشهد موت رفاقه، ثم خرج بعد ثمانية عشر عاماً شاهداً على قسوة المعتقل.">
+        <h3>تزمامارت: الزنزانة رقم 10 – أحمد المرزوقي</h3>
+        <p class="price">9 $</p>
+        <p class="old-price">12 $</p>
+    </div>
+
+    <div class="card">
+        <div class="discount">-35%</div>
+        <img src="https://i.pinimg.com/736x/f3/fa/e9/f3fae9e3223402cab26822c913c81f0e.jpg" alt="" title="ينغمس العالم في ظلام كامل، فيسود الخوف وتنهار القيم، ويصبح العميان حكّاماً. يحاول البطل النجاة وفهم ما يحدث، ليدرك أن الظلام الحقيقي هو ظلام العقول.">
+        <h3>في ممر الفئران – أحمد خالد توفيق</h3>
+        <p class="price">4 $</p>
+        <p class="old-price">5.55 $</p>
+    </div>
+
+    <div class="card">
+        <div class="discount">-20%</div>
+        <img src="https://i.pinimg.com/736x/c4/2c/cd/c42ccd9d2701b196de01350612ef72cb.jpg" alt="" title="تتابع الرواية رحلة خالد بعد خروجه من زيكولا، إذ يدخل عالم أماريتا المليء بالصراعات والخيانة. يكتشف حقائق خطيرة عن الحكم والحروب، ويحاول حماية من يحب وسط مؤامرات تهدد الجميع. وتكشف الأحداث أن القوة الحقيقية ليست في السيوف، بل في الاختيار والشجاعة.">
+        <h3>رواية أماريتا – عمرو عبد الحميد</h3>
+        <p class="price">4 $</p>
+        <p class="old-price">7 $</p>
+    </div>
+
+    <div class="card">
+        <div class="discount">-36%</div>
+        <img src="https://i.pinimg.com/736x/e3/7b/3b/e37b3b908ea6197b4ab754981c5922fd.jpg" alt="" title="يحكي خالد رحلته إلى أرض زيكولا، حيث لا يُتعامَل بالمال بل بالذكاء. يجد نفسه مهدداً بخسارة “وحداته” فيواجه اختبارات صعبة، ويكافح ليعود لوطنه. وفي النهاية يدرك قيمة العقل والحب قبل أي شيء.">
+        <h3>أرض زيكولا</h3>
+        <p class="price">8 $</p>
+        <p class="old-price">15 $</p>
+    </div>
+
+    <div class="card">
+        <div class="discount">-50%</div>
+        <img src="https://i.pinimg.com/736x/15/83/d1/1583d1940e073158c30327465bbb3681.jpg" alt="" title="تدور الرواية حول شاب ينتقل إلى منزل قديم ليجد نفسه وسط أحداث غامضة وصوت خطوات يطارده ليلاً. يكتشف أن البيت يحمل سراً مظلماً مرتبطاً بروح شريرة تسعى للانتقام، ويجد نفسه محاصراً بين الحقيقة والوهم وهو يحاول الهرب من اللعنة التي تطارده.">
+        <h3>منزل أبو خطوة – حسن الجندي</h3>
+        <p class="price">3 $</p>
+        <p class="old-price">9 $</p>
+    </div>
+    <div class="card">
+        <div class="discount">-10%</div>
+        <img src="https://i.pinimg.com/736x/b9/4d/4a/b94d4a704db83a2a9e7ef2902346743a.jpg" alt="" title="تتناول الرواية حياة مصطفى سعيد بين السودان وإنجلترا، وتكشف صراع الهوية بين الشرق والغرب وآثار الاستعمار على الإنسان والمجتمع">
+        <h3>موسم الهجرة إلى الشمال – الطيب صالح</h3>
+        <p class="price">4 $</p>
+        <p class="old-price">5 $</p>
+    </div>
+    <div class="card">
+        <div class="discount">-23%</div>
+        <img src="https://i.pinimg.com/736x/7e/64/75/7e6475db5f1fcff6303293fc6ff5c61a.jpg" alt="" title="تحكي الرواية قصة حب معقد بين بطلة الرواية ورجل غامض، مليئة بالمشاعر المتناقضة، الخيانة، والأسرار. تواجه البطلة صراعات عاطفية كبيرة قبل أن تتعلم كيف تغفر لنفسها وللآخرين.">
+        <h3>رواية فلتغفري – أثير النشمي</h3>
+        <p class="price">4 $</p>
+        <p class="old-price">7  $</p>
+    </div>
+    <div class="card">
+        <div class="discount">-10%</div>
+        <img src="https://i.pinimg.com/736x/48/ef/f8/48eff85a920e086ccf8c0e1744834046.jpg" alt="" title="حكي الرواية قصة حب قوية مليئة بالعاطفة والتضحية، حيث تواجه البطلة تحديات الخيانة والفقدان، وتتعلّم حدود الحب وما يمكن تحمله من ألم.">
+        <h3>أحببتك أكثر مما ينبغي – أثير النشمي</h3>
+        <p class="price">3 $</p>
+        <p class="old-price">4.99 $</p>
+        
+    </div>
+    </div>
+</body>
+<footer>
+        <div id="container">
+            <div class="logo" style="font-size: 2rem; margin-bottom: 1rem;">THE FAHS BOOKS</div>
+            <p>Thank you for  your visite </p>
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="https://www.facebook.com/profile.php?id=100077493904053"><i class="fab fa-facebook"></i></a>
+                <a href="https://www.instagram.com/rimirimi5505?igsh=MWxnazU0MWM0Y3h1ZA=="><i class="fab fa-instagram"></i></a>
+                <a href="tel:+212645-831340"><i class="fab fa-whatsapp"></i></a>
+            </div>
+            <p>&copy; 2025 THE FAHS BOOKS . All rights reserved.</p>
+        </div>
+    </footer>
+</html>
+  

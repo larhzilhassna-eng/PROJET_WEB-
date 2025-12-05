@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAHSBOOKS Store</title>
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.6.3/css/all.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Georgia',serif;
+        }
+        
+        body {
+            background-color: #f8f9fa;
+            color: #301700;
+            line-height: 1;
+        }
+         body {
+            background: #f5f1e8;
+            color: #4a3520;
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        header {
+            background:  #542a00;
+            color: white;
+            padding: 2rem 0;
+            text-align: center;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+        
+        .logo {
+            font-size: 2.8rem;
+            font-weight: bold;
+            margin-bottom: 0.5rem;
+        }
+        
+        .tagline {
+            font-style: italic;
+            color: #d7ccc8;
+            font-size: 1.2rem;
+        }
+         nav {
+            background: #4f2500;
+            padding: 1rem 0;
+        }
+        
+        nav ul {
+            display: flex;
+            justify-content: center;
+            list-style: none;
+            gap: 2rem;
+        }
+        
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 0.5rem 1.2rem;
+            border-radius: 20px;
+            transition: all 0.3s;
+        }
+        
+        nav a:hover {
+            background: #a37746;
+            transform: translateY(-2px);
+        }
+        .conte {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+       
+        
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .hero {
+            background: linear-gradient(135deg, #b9681c, #441f00);
+            color: rgb(240, 236, 233);
+            padding: 2px 0 ;
+            text-align: left;
+            margin-bottom: 50px;
+        }
+        .hero img{
+            border-radius: 50%;
+            text-align: center;
+            width: auto;
+            height: 180px;
+        }
+        .hero h1 {
+
+            font-style: italic;
+            font-size: 16px;
+            margin-bottom: 5px;
+        }
+        
+        .hero p {
+            font-style: italic;
+            font-size: 14px;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        .book-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 25px;
+            margin-bottom: 40px;
+        }
+        .book-card1{
+            background-color: white;
+            border-radius: 5px;
+            overflow: hidden;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .book-card1 img{
+            width: auto;
+            height: 200px;
+        }
+        
+        .book-card2 {
+            background-color: white;
+            border-radius: 5px;
+            overflow: hidden;
+            box-shadow:  0 4px 8px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .book-card2 img{
+            width: auto;
+            height: 200px;
+        }
+        .book-card3{
+            background-color: white;
+            border-radius: 5px;
+            overflow: hidden;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .book-card3 img{
+            width: auto;
+            height: 200px;
+        }
+        .booh-card4{
+            background-color: white;
+            border-radius: 5px;
+            overflow: hidden;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .book-card4 img{
+            width: auto;
+            height: 200px;
+        }
+        .book-card5{
+            background-color: white;
+            border-radius: 5px;
+            overflow: hidden;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .book-card5 img{
+            width: auto;
+            height: 200px;
+        }
+        .book-card6{
+            background-color: white;
+            border-radius: 5px;
+            overflow: hidden;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .book-card6 img{
+            width: auto;
+            height: 200px;
+        }
+        .book-card7{
+            background-color: white;
+            border-radius: 5px;
+            overflow: hidden;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .book-card7 img{
+            width: auto;
+            height: 200px;
+        }
+        .book-card8{
+            background-color: white;
+            border-radius: 5px;
+            overflow: hidden;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s box-shadow 0.3s;
+        }
+        .book-card8 img{
+            width: auto;
+            height: 200px;
+        }
+        .book-card9{
+             background-color: white;
+            border-radius: 5px;
+            overflow: hidden;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s box-shadow 0.3s;
+        }
+        .book-card9 img{
+            width: auto;
+            height: 200px;
+        }
+        .book-card1:hover{
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+            transform:scale(1.05);
+        }
+        .book-card2:hover{
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+            transform:scale(1.05);
+        }
+        .book-card3:hover{
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+            transform:scale(1.05);
+        }
+        .book-card4:hover{
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+            transform:scale(1.05);
+        }
+        .book-card5:hover{
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+            transform:scale(1.05);
+        }
+        .book-card6:hover{
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+            transform:scale(1.05);
+        }
+        .book-card7:hover{
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+            transform:scale(1.05);
+        }
+        .book-card8:hover{
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+            transform:scale(1.05);
+        }
+        .book-card9:hover{
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+            transform:scale(1.05);
+        }
+        .book-cover {
+            height: 200px;
+            width:150px;
+            background-color: #e0e0e0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #ffffff;
+            font-size: 14px;
+            text-align: center;
+            padding: 15px;
+        }
+        .book-details {
+            padding: 20px;
+        }
+        .book-title {
+            font-weight: 600;
+            font-size: 18px;
+            margin-bottom: 8px;
+            color: #5f3300;
+        }
+        
+        .book-author {
+            color: #f7a75d;
+            font-size: 14px;
+            margin-bottom: 10px;
+        }
+        
+        .book-meta {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-bottom: 15px;
+        }
+        
+        .series-badge {
+            background-color: #642d00;
+            color: white;
+            font-size: 12px;
+            padding: 3px 10px;
+            border-radius: 12px;
+        }
+        
+        .book-format {
+            font-size: 14px;
+            color: #f9ffff;
+        }
+        
+        .book-price {
+            font-weight: 700;
+            font-size: 20px;
+            color: #271200;
+            margin-bottom: 15px;
+        }
+        
+        .add-to-cart {
+            background-color: #8d4c0e;
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 4px;
+            cursor: pointer;
+            font-weight: 600;
+            width: 100%;
+            transition: background-color 0.3s;
+            text-decoration: none;
+            display: inline-block;
+            text-align: center;
+        }
+        
+        .add-to-cart:hover {
+            background-color: #411f00;
+        }
+footer {
+    background: #542a00;
+    color: white;
+    text-align: center;
+    padding: 2rem 0;
+    margin-top: 3rem;
+}
+    .social-icons {
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      margin: 2rem 0;
+    }
+    .social-icons a {
+      color: white;
+      font-size: 1.8rem;
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      background: rgba(255,255,255,0.1);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+      position: relative;
+      overflow: hidden;
+    }
+    
+    .social-icons a::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -100%;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);
+      transition: left 0.7s;
+    }
+    
+    .social-icons a:hover {
+      color: #d7a86e;
+      transform: translateY(-10px) scale(1.1);
+      box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3),
+                  0 0 30px rgba(215, 168, 110, 0.2);
+      background: rgba(255,255,255,0.15);
+    }
+    
+    .social-icons a:hover::before {
+      left: 100%;
+    }
+        @media (max-width: 768px) {
+            .book-list {
+                grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            }
+            
+            .hero h1 {
+                font-size: 28px;
+            }
+            
+            .hero p {
+                font-size: 16px;
+            }
+            .header-content {
+                flex-direction: column;
+                gap: 15px;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .book-list {
+                grid-template-columns: 1fr;
+            }
+        }
+         @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2.2rem;
+            }
+            
+            .quote-text {
+                font-size: 1.1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo"> THE FAHS BOOKS</div>
+            <div class="tagline">Welcome to our site </div>
+        </div>
+    </header>
+    <nav class="lien">
+        <div class="container">
+            <ul>
+                <li><a href="welcome.html">Home</a></li>
+                <li><a href="Mainphilo.html">Philosophy Books </a></li>
+                <li><a href="Fantasy Books.html">Fantasy Books </a></li>
+                <li><a href="Relegious.html">Relegious Books </a></li>
+                <li><a href="children books.html">Children Books </a></li>
+            </ul>
+        </div>
+    </nav>
+    <section class="hero">
+        <div class="conte">
+            <table>
+                <tr>
+                    <td>
+                        <img src="https://th.bing.com/th/id/R.27d036f1c7d8851fa1bf4c6f59ee73f4?rik=0RUNL6kAvIHoDg&pid=ImgRaw&r=0" alt="">
+                    </td>
+                    <td>
+                        <h1><u>FYODOR DOTOYEVSKY</u></h1><br>
+                        <p>A Russian philosopher 
+                        Born on November 11, 1821 in MOSCOW
+                        Passed away on february 9, 1881 
+                        </p><br> 
+                        <p>And this are his most famous works : <br><br> -"Crime & Punishement"<br> <br> -"The BROTHERS Karamazov" <br><br> -"The idiot"</p>
+                    </td>
+                </tr>
+            </table>
+        </div>
+    </section>
+    <section class="conte">
+        <div class="book-list">
+            <div class="book-card1">
+                <div class="book-cover"><img src="https://cdn2.penguin.com.au/covers/original/9780140447927.jpg" alt="">
+                </div>
+                <div class="book-details">
+                    <div class="book-title">The Idiot</div>
+                    <div class="book-author">by FYODOR DOTOYEVSKY</div>
+                    <div class="book-price">$14.00</div>
+                    <a href="https://wa.me/212772131418?text=I%20want%20to%20buy%20this%20book.%20The%20Idiot%20." class="add-to-cart">Cantact us </a>
+                </div>
+            </div>
+            <div class="book-card2"><div class="book-cover">
+                <img src="https://tse4.mm.bing.net/th/id/OIP.IcyhY-4Y0RqjP4kn4yXDuQAAAA?rs=1&pid=ImgDetMain&o=7&rm=3" alt="">
+                </div>
+                <div class="book-details">
+                    <div class="book-title">White nights</div>
+                    <div class="book-author">by FYODOR DOTOYEVSKY</div>
+                    <div class="book-price">$15.00</div>
+                    <a href="https://wa.me/212772131418?text=I%20want%20to%20buy%20this%20book.%20White%20nights%20." class="add-to-cart">Cantact us </a>
+                </div>
+            </div>
+            <div class="book-card3">
+                <div class="book-cover">
+                    <img src="https://th.bing.com/th/id/OIP.3icyBXWX4gZYBPMptCTbEgHaLy?w=185&h=294&c=7&r=0&o=7&pid=1.7&rm=3" alt="">
+                </div>
+                <div class="book-details">
+                    <div class="book-title">The Crime and Punchiment </div>
+                    <div class="book-author">by FYODOR DOTOYEVSKY</div>
+                    <div class="book-price">$15.00</div>
+                    <a href="https://wa.me/212772131418?text=I%20want%20to%20buy%20this%20book.%20The%20Crime%20and%20Punchiment%20." class="add-to-cart">Cantact us </a>
+                </div>
+            </div>
+            <div class="book-card4">
+                <div class="book-cover">
+                    <img src="data:image/webp;base64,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" alt="">
+                </div>
+                <div class="book-details">
+                    <div class="book-title">Demon</div>
+                    <div class="book-author">by FYODOR DOTOYEVSKY</div>
+                    <div class="book-price">$24.99</div>
+                    <a href="https://wa.me/212772131418?text=I%20want%20to%20buy%20this%20book.%20Demon%20." class="add-to-cart">Cantact us </a>
+                </div>
+            </div>
+            <div class="book-card5">
+                <div class="book-cover">
+                    <img src="https://tse2.mm.bing.net/th/id/OIP.w39VgCpCcKksFfxoCYMNfwAAAA?rs=1&pid=ImgDetMain&o=7&rm=3" alt="">
+                </div>
+                <div class="book-details"> 
+                    <div class="book-title">THE DOUBLE </div>
+                    <div class="book-author"> by FYODOR DOTOYEVSKY</div>
+                    <div class="book-price"> $24 </div>
+                    <a href="https://wa.me/212772131418?text=I%20want%20to%20buy%20this%20book.%20The%20Double%20." class="add-to-cart">Cantact us </a>
+                </div>
+            </div>
+            <div class="book-card6">
+                <div class="book-cover">
+                    <img src="https://tse3.mm.bing.net/th/id/OIP.Eaz8YdoYD-lKGoauUyWMFwAAAA?rs=1&pid=ImgDetMain&o=7&rm=3" alt="">
+                </div>
+                <div class="book-details"> 
+                    <div class="book-title">POOR FOLK AND OTHER STORIES </div>
+                    <div class="book-author"> by FYODOR DOTOYEVSKY</div>
+                    <div class="book-price"> $30 </div>
+                    <a href="https://wa.me/212772131418?text=I%20want%20to%20buy%20this%20book.%20POOR%20FOLK%20AND%20OTHER%20STORIES%20." class="add-to-cart">Cantact us </a>
+                </div>
+            </div>
+            <div class="book-card7">
+                <div class="book-cover">
+                    <img src="https://th.bing.com/th/id/OIP.Cpq82Zd2d3ck4JkzHN81tgAAAA?o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3" alt="">
+                </div>
+                <div class="book-details"> 
+                    <div class="book-title">THE BROTHERS KARAMAZOV </div>
+                    <div class="book-author"> by FYODOR DOTOYEVSKY</div>
+                    <div class="book-price"> $19.99 </div>
+                    <a href="https://wa.me/212772131418?text=I%20want%20to%20buy%20this%20book.%20The%20Brothers%20Karamazov%20." class="add-to-cart">Cantact us </a>
+                </div>
+            </div>
+            <div class="book-card8">
+                <div class="book-cover">
+                    <img src="https://tse4.mm.bing.net/th/id/OIP.J4J8YfsWpujjCKLjVbfcsAHaLU?rs=1&pid=ImgDetMain&o=7&rm=3" alt="">
+                </div>
+                <div class="book-details"> 
+                    <div class="book-title">Notes from Underground </div>
+                    <div class="book-author"> by FYODOR DOTOYEVSKY</div>
+                    <div class="book-price"> $35 </div>
+                    <a href="https://wa.me/212772131418?text=I%20want%20to%20buy%20this%20book.%20Notes%20from%20Underground%20." class="add-to-cart">Cantact us </a>
+                </div>
+            </div>
+            <div class="book-card9">
+                <div class="book-cover">
+                    <img src="https://tse1.mm.bing.net/th/id/OIP.ZMEDWhJunqj2VM075lQYMgAAAA?w=324&h=500&rs=1&pid=ImgDetMain&o=7&rm=3" alt="">
+                </div>
+                <div class="book-details"> 
+                    <div class="book-title">THE HOUSE OF DEAD </div>
+                    <div class="book-author"> by FYODOR DOTOYEVSKY</div>
+                    <div class="book-price"> $23.99</div>
+                    <a href="https://wa.me/212772131418?text=I%20want%20to%20buy%20this%20book.%20THE%20HOUSE%20OF%20DEAD%20." class="add-to-cart">Cantact us </a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer>
+        <div class="container">
+            <div class="logo" style="font-size: 2rem; margin-bottom: 1rem;">THE FAHS BOOKS</div>
+            <p>Thank you for  your visite </p>
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="https://www.facebook.com/profile.php?id=100077493904053"><i class="fab fa-facebook"></i></a>
+                <a href="https://www.instagram.com/rimirimi5505?igsh=MWxnazU0MWM0Y3h1ZA=="><i class="fab fa-instagram"></i></a>
+                <a href="tel:+212645-831340"><i class="fab fa-whatsapp"></i></a>
+            </div>
+            <p>&copy; 2025 THE FAHS BOOKS . All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

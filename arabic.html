@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>THE FAHS BOOKS store </title>
+     <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.6.3/css/all.css">
+<style>
+    body {
+    height: 100%;
+    background-color:#fdedf4;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+    font-family: serif;
+  }
+  .heady{
+  max-width: 1200;
+  margin: 0 auto;
+  padding:0 20px ;
+}
+header{
+  background: #b36f92;
+  color: white;
+  padding: 2rem 0;
+  text-align:center ;
+ 
+  
+}
+.logo{
+  font-size: 2.8rem;
+  font-weight:bold ;
+  margin-bottom: 0.5rem;
+      
+  
+}
+.tagline{
+  font-style: italic;
+  color: #d7ccc8;
+  font-size: 1.2rem;
+
+}
+nav {
+  background:  #835068;
+  padding: 1rem 0;
+}
+nav ul {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  gap: 2rem;
+}
+        
+nav a {
+  color: white;
+  text-decoration: none;
+  padding: 0.5rem 1.2rem;
+  border-radius: 20px;
+  transition: all 0.3s;
+}
+
+nav a:hover {
+  background: #945f78;
+  transform: translateY(-2px);
+  }
+
+h1 {
+  color: rgb(52, 7, 37);
+  margin-top: 30px;
+  text-shadow: 2px 2px 10px black;
+}
+.intro {
+  max-width: 700px;
+  margin: 20px auto;
+  color: #444;
+  font-size: 16px;
+  line-height: 1.6;
+}
+.books-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 40px;
+}
+.book {
+  position: relative;
+  width: 200px;
+  height: 300px;
+  overflow: hidden;
+  border-radius: 15px;
+  box-shadow: 0 10px 10px rgba(0,0,0,0.2);
+  transition: transform 0.3s;
+  cursor: pointer;
+}
+.book:hover {
+  transform: scale(1.05);
+}
+.book img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.book-info {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.75);
+  color: white;
+  opacity: 0;
+  transition: opacity 0.4s;
+  padding: 15px;
+  box-sizing: border-box;
+}
+.book:hover .book-info {
+  opacity: 1;
+}
+.book-info h3 {
+  margin-top: 10px;
+  font-size: 18px;
+  color: #fbc531;
+}
+.book-info p {
+  font-size: 14px;
+  margin: 8px 0;
+}
+.book-info span {
+  display: block;
+  margin-top: 5px;
+  font-size: 13px;
+}
+button {
+  color: rgb(52, 7, 37);
+  background-color: #fdedf4;
+  padding: 10px;
+  border-radius: 10px;
+  cursor: pointer;
+  margin-top: 16px;
+  font-weight:bold ;
+  box-shadow: 0 4px 8px #e756de;}
+button:hover {
+  background-color: #ffbe0d;
+}
+.next{
+  color:#fdedf4;
+  background-color:rgb(52, 7, 37);
+  padding: 10px;
+  border-radius: 10px;
+  cursor: pointer;
+  margin-top: 16px;
+  font-weight:10px;
+  font-size: x-large;
+  box-shadow: 0px 4px 12px #0c0a03;
+  margin-top:40px ;
+  padding:10px 30px;
+  border:0 ;
+}
+
+.next:hover{
+  color: rgb(52, 7, 37);
+  background-color:#ba8a07;
+}
+footer {
+  background: rgb(52, 7, 37);
+  color: white;
+  text-align: center;
+  padding: 2rem 0;
+  margin-top: 3rem;
+ }
+.container{
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+.logo{
+    font-size: 2.8rem;
+    font-weight: bold;
+    margin-bottom: 0.5rem;
+    width: 100%;
+}    
+.social-icons {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  margin: 1.5rem 0;
+} 
+.social-icons a {
+  color: white;
+  font-size: 1.5rem;
+  transition: color 0.3s;
+}
+        
+.social-icons a:hover {
+  color: #d7a86e;
+}
+
+        
+</style>
+</head>
+<body>
+  <header>
+    <div class="heady">
+       <div class="logo"> THE FAHS BOOKS </div>
+       <div class="tagline"> Welcome to our site</div>
+
+    </div>
+  </header>
+  <nav>
+    <div class="heady">
+      <ul>
+        <li><a href="welcome.html"> Home</a></li>
+        <li><a href="Mainphilo.html"> Philosophy Books</a></li>
+        <li><a href="Fantasy Books.html">Fantasy Books</a></li>
+        <li><a href="Relegious.html"> Relegious Books</a></li>
+        <li><a href="children books.html"> Children Books</a></li>
+      </ul>
+
+    </div>
+  </nav>
+    
+    <h1>Arabic Children's Books</h1>
+    <p class="intro">These children books have been carefully selected to inspire young minds, teach moral values,
+         and encourage a love for reading.
+         Each book offers knowledge, imagination, 
+        and life lessons in a simple and fun way — perfect for children who are growing 
+        and learning about the world around them</p>
+
+<div class="books-container">
+  <div class="book">
+    <img src="https://m.media-amazon.com/images/I/61WwcQsFaUL._SY342_.jpg" alt="القرد والسلحفاة">
+    <div class="book-info">
+      <h3>القرد والسلحفاة</h3>
+      <p>تاليف طيب مسالم</p>
+      
+      <span>العمر: 3-9 سنوات</span>
+      <span>الثمن : $ 5.86</span>
+      <p>قصة رائعة مليئة بالعبر والحكم مشوقة للأطفال
+مصحوبة بالصور التي قد تدعم خيال الطفل لمواكبة القصة
+وضعت خط مقبول وواضح لسهولة القراءة.</p>
+     <a href="https://wa.me/212772131418?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%21%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B4%D8%B1%D8%A7%D8%A1%20%D9%87%D8%B0%D8%A7%20%D8%A7%D9%84%D9%83%D8%AA%D8%A7%D8%A8%3A%22%D8%A7%D9%84%D9%82%D8%B1%D8%AF%20%D9%88%20%D8%A7%D9%84%D8%B3%D9%84%D8%AD%D9%81%D8%A7%D8%A9%22" target="_blank">
+  <button>اشتري من هنا</button>
+</a>
+    </div>
+  </div>
+
+  <div class="book">
+    <img src="https://m.media-amazon.com/images/I/611v85HPa4L._SY342_.jpg" alt="القمر والبحيرة">
+    <div class="book-info">
+      <h3>القمر والبحيرة</h3>
+      <p> تأليف طيب مسالم </p>
+      <span>العمر: 4-9 سنوات</span>
+      <span>الثمن : $ 4.86</span>
+      <p>قصة مشوقة للأطفال عربية بامتياز
+خط واضح وسميك لسهولة القراءة
+خط مناسب للقصة
+أحداث وعبر وتخيلات مشوقة</p>
+      <a href="https://wa.me/212772131418?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%21%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B4%D8%B1%D8%A7%D8%A1%20%D9%87%D8%B0%D8%A7%20%D8%A7%D9%84%D9%83%D8%AA%D8%A7%D8%A8%3A%22%D8%A7%D9%84%D9%82%D9%85%D8%B1%20%D9%88%20%D8%A7%D9%84%D8%A8%D8%AD%D9%8A%D8%B1%D8%A9%22" target="_blank">
+  <button>اشتري من هنا</button>
+</a>
+    </div>
+  </div>
+
+  <div class="book">
+    <img src="https://cdn.abjjad.com/pub/f629bc6f-6ece-4b8f-aa0b-ae3fdd6044d5-192X290.png" alt="تاجر البندقية">
+    <div class="book-info">
+      <h3>تاجر البندقية</h3>
+      <p>تأليف كامل كيلاني </p>
+      <span>العمر: 4-15 عاما </span>
+      <span>الثمن : $ 13.86 </span>
+      <p>يُعلّم الأطفال أن التسامح والرحمة أسمى من الانتقام، وأن العدل الحقيقي يقوم على الإنسانية لا على القوانين الجامدة.</p>
+      <a href="https://wa.me/212772131418?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%21%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B4%D8%B1%D8%A7%D8%A1%20%D9%87%D8%B0%D8%A7%20%D8%A7%D9%84%D9%83%D8%AA%D8%A7%D8%A8%3A%22%D8%AA%D8%A7%D8%AC%D8%B1%20%D8%A7%D9%84%D8%A8%D9%86%D8%AF%D9%82%D9%8A%D8%A9%22" target="_blank">
+  <button>اشتري من هنا</button>
+</a>
+    </div>
+  </div>
+
+  <div class="book">
+    <img src="https://cdn.abjjad.com/pub/a2fd1e95-f62f-4a84-aa0e-563a842bd18d-192X290.png" alt="بَدْرُ البُدُور">
+    <div class="book-info">
+      <h3>بَدْرُ البُدُور</h3>
+      <p>تأليف كامل كيلاني</p>
+      <span>العمر: 4-16 عاما</span>
+      <span>الثمن : $ 13.86 </span>
+      <p>يُعلّم الأطفال أن الشجاعة والذكاء يمكنهما التغلب على الظلم، وأن الخير ينتصر حين يتمسّك الإنسان بالحق.</p>
+      <a href="https://wa.me/212772131418?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%21%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B4%D8%B1%D8%A7%D8%A1%20%D9%87%D8%B0%D8%A7%20%D8%A7%D9%84%D9%83%D8%AA%D8%A7%D8%A8%3A%22%D8%A8%D8%AF%D8%B1%20%D8%A7%D9%84%D8%A8%D8%AF%D9%88%D8%B1%22" target="_blank">
+  <button>اشتري من هنا</button></a>
+    </div>
+  </div>
+  </div>
+<div class="books-container">
+  <div class="book">
+    <img src="https://cdn.abjjad.com/pub/d7095285-bfa2-4f3c-996e-ee854979692d-192X290.png" 
+    alt="الْحِمَارُ الْقَارِئ"> 
+    <div class="book-info">
+      <h3>الْحِمَارُ الْقَارِئ</h3>
+      <p>تأليف كامل كيلاني</p>
+      <span>العمر: 8-16 عاما</span>
+      <span>الثمن : $ 10.86 </span>
+      <p>يُعلّم الأطفال قيمة حبّ القراءة، وأن المعرفة تغيّر حياة الإنسان وترفعه مهما كان وضعه أو قدراته.</p>
+      <a href="https://wa.me/212772131418?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%21%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B4%D8%B1%D8%A7%D8%A1%20%D9%87%D8%B0%D8%A7%20%D8%A7%D9%84%D9%83%D8%AA%D8%A7%D8%A8%3A%22%D8%A7%D9%84%D8%AD%D9%85%D8%A7%D8%B1%20%D8%A7%D9%84%D9%82%D8%A7%D8%B1%D8%A6%22"target="_blank">
+  <button>اشتري من هنا</button></a>
+    </div>
+  </div>
+
+  <div class="book">
+    <img src="https://cdn.abjjad.com/pub/fb37363f-2457-426b-bb2c-4b0491d613f4-192X290.png" alt="ملكة الثلج">
+    <div class="book-info">
+      <h3>ملكة الثلج</h3>
+      <p>تأليف هانس كريستيان أندريس</p>
+      <span>العمر: 8-16 عاما</span>
+      <span>الثمن : $ 12.86 </span>
+      <p>يُعلّم لأطفال أن قوة الصداقة والمحبة الحقيقية قادرة على هزم الشرّ وتجاوز أصعب المغامرات.</p>
+      <a href="https://wa.me/212772131418?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%21%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B4%D8%B1%D8%A7%D8%A1%20%D9%87%D8%B0%D8%A7%20%D8%A7%D9%84%D9%83%D8%AA%D8%A7%D8%A8%3A%22%D9%85%D9%84%D9%83%D8%A9%20%D8%A7%D9%84%D8%AB%D9%84%D8%AC%22" target="_blank">
+  <button>اشتري من هنا</button></a>
+    </div>
+  </div>
+
+    <div class="book">
+    <img src="https://cdn.abjjad.com/pub/c8ca7275-4094-445b-81e2-e3839733136c-192X290.png" alt="الإخوة السود">
+    <div class="book-info">
+      <h3>الإخوة السود</h3>
+      <p>تأليف ليزا تيتزير </p>
+      <span>العمر: 7-17 عاما</span>
+      <span>الثمن : $ 14.86 </span>
+      <p>يعلم الأطفال  قيم التعاون، الشجاعة، والإخلاص بين الإخوة وأهمية الوحدة لمواجهة التحديات.</p>
+       <a href="https://wa.me/212772131418?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%21%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B4%D8%B1%D8%A7%D8%A1%20%D9%87%D8%B0%D8%A7%20%D8%A7%D9%84%D9%83%D8%AA%D8%A7%D8%A8%3A%22%D8%A7%D9%84%D8%A5%D8%AE%D9%88%D8%A9%20%D8%A7%D9%84%D8%B3%D9%88%D8%AF%22" target="_blank">
+  <button>اشتري من هنا</button></a>
+    </div>
+  </div> 
+
+    <div class="book">
+    <img src="https://cdn.abjjad.com/pub/0e0e92f3-2c50-4a56-abe7-889e272172df-192X290.png" alt="وصفات الأميرات ">
+    <div class="book-info">
+      <h3>وصفات الأميرات</h3>
+      <p> تأليف ديزني</p>
+      <span>العمر: 6-17 عاما </span>
+      <span>الثمن : $ 13.86 </span>
+      <p>  يقدم للأطفال متعة اكتشاف وصفات سهلة ولذيذة بطريقة مرحة، مع تشجيع الإبداع والمشاركة في الطبخ.
+   </p>
+        <a href="https://wa.me/212772131418?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%21%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B4%D8%B1%D8%A7%D8%A1%20%D9%87%D8%B0%D8%A7%20%D8%A7%D9%84%D9%83%D8%AA%D8%A7%D8%A8%3A%22%D9%88%D8%B5%D9%81%D8%A7%D8%AA%20%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1%D8%A7%D8%AA%22" target="_blank">
+  <button>اشتري من هنا</button></a>
+    </div>
+  </div> 
+  </div>
+<div class="books-container">
+    <div class="book">
+    <img src="https://cdn.abjjad.com/pub/56ceaaa3-83d3-4fd0-a992-377068ce50f2-192X290.png" alt="حكاية بهلول">
+    <div class="book-info">
+      <h3>حكاية بهلول</h3>
+      <p>تأليف كامل كيلاني </p>
+      <span>العمر: 6-17 عاما  </span>
+      <span>الثمن : $ 15.86 </span>
+      <p>يقدم للأطفال  حكاية ممتعة تعلم الحكمة والذكاء والفكاهة، وتشجع على التفكير وحل المشكلات بذكاء وبساطة.</p>
+      <a href="https://wa.me/212772131418?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%21%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B4%D8%B1%D8%A7%D8%A1%20%D9%87%D8%B0%D8%A7%20%D8%A7%D9%84%D9%83%D8%AA%D8%A7%D8%A8%3A%22%D8%AD%D9%83%D8%A7%D9%8A%D8%A9%20%D8%A8%D9%87%D9%84%D9%88%D9%84%22"target="_blank">
+  <button>اشتري من هنا</button></a>
+    </div>
+  </div> 
+  
+    <div class="book">
+    <img src="https://cdn.abjjad.com/pub/6c4cb590-b66c-4871-a5cb-5da5add6cac7-192X290.png" alt="الميرانتي أمير البحار">
+    <div class="book-info">
+      <h3>الميرانتي أمير البحار</h3>
+      <p>أليف أحمد خالد توفيق</p>
+      <span>العمر: 6-17 عاما  </span>
+      <span>الثمن : $ 19.86 </span>
+      <p> يقدم للأطفال  مغامرة شيقة في عالم البحار تعلّم الشجاعة، الاستكشاف، وحماية الطبيعة البحرية.</p>
+      <a href="https://wa.me/212772131418?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%21%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B4%D8%B1%D8%A7%D8%A1%20%D9%87%D8%B0%D8%A7%20%D8%A7%D9%84%D9%83%D8%AA%D8%A7%D8%A8%3A%22%D8%A7%D9%84%D9%85%D9%8A%D8%B1%D8%A7%D9%86%D8%AA%D9%8A%20%D8%A3%D9%85%D9%8A%D8%B1%20%D8%A7%D9%84%D8%A8%D8%AD%D8%A7%D8%B1%22"target="_blank">
+  <button>اشتري من هنا</button></a>
+    </div>
+  </div> 
+  
+    <div class="book">
+    <img src="https://cdn.abjjad.com/pub/b82f688c-1da4-4629-a929-4723f2c54b6e-192X290.jpg" alt="من أخذ العربة؟">
+    <div class="book-info">
+      <h3>من أخذ العربة؟</h3>
+      <p>تأليف ماريا دعدوش</p>
+      <span>العمر: 6-17 عاما  </span>
+      <span>الثمن : $ 24.86 </span>
+      <p>  يقدم للأطفال  قصة مسلية تحفّز الفضول والتفكير المنطقي، وتشجّع على حل الألغاز والملاحظة الدقيقة.</p>
+      <a href="https://wa.me/212772131418?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%21%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B4%D8%B1%D8%A7%D8%A1%20%D9%87%D8%B0%D8%A7%20%D8%A7%D9%84%D9%83%D8%AA%D8%A7%D8%A8%3A%22%D9%85%D9%86%20%D8%A3%D8%AE%D8%B0%20%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D8%A9%3F%22 "target="_blank">
+  <button>اشتري من هنا</button></a>
+      
+    </div>
+  </div> 
+
+    <div class="book">
+    <img src="https://cdn.abjjad.com/pub/df410104-8e75-4860-a3c9-eb4ed8350134-192X290.png" alt="رحلة تساؤل">
+    <div class="book-info">
+      <h3>رحلة تساؤل</h3>
+      <p>تأليف مبادرة رحلة تساؤل - برنامج إيديوكويست</p>
+      <span>العمر: 6-17 عاما  </span>
+      <span>الثمن : $ 29.86 </span>
+      <p>يشجيع الأطفال  على الفضول والاستكشاف، وتحفيز التفكير النقدي وطرح الأسئلة لفهم العالم من حولهم.</p>
+      <a href="https://wa.me/212678676403?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%21%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B4%D8%B1%D8%A7%D8%A1%20%D9%87%D8%B0%D8%A7%20%D8%A7%D9%84%D9%83%D8%AA%D8%A7%D8%A8%3A%22%D8%B1%D8%AD%D9%84%D8%A9%20%D8%AA%D8%B3%D8%A7%D8%A1%D9%84%22"target="_blank">
+  <button>اشتري من هنا</button></a>
+      
+    </div>
+  </div> 
+</div>
+<a href="french.html"><button class="next">  ⬅</button></a>
+<a href="theater.html"><button class="next"> ➡   </button></a>
+</body>
+<footer>
+        <div class="container">
+            <div class="logo" style="font-size: 2rem; margin-bottom: 1rem;">THE FAHS BOOKS</div>
+            <p>Thank you for  your visite </p>
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="https://www.facebook.com/profile.php?id=100077493904053"><i class="fab fa-facebook"></i></a>
+                <a href="https://www.instagram.com/rimirimi5505?igsh=MWxnazU0MWM0Y3h1ZA=="><i class="fab fa-instagram"></i></a>
+                <a href="tel:+212645-831340"><i class="fab fa-whatsapp"></i></a>
+            </div>
+            <p>&copy; 2025 THE FAHS BOOKS . All rights reserved.</p>
+        </div>
+</footer>
+</html>

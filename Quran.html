@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.6.3/css/all.css">
+<title>Quran & Sciences - FAHS Books</title>
+</head>
+<style>
+
+:root {
+    --brown-dark: #4e342e;
+    --brown-medium: #795548;
+    --brown-light: #d7ccc8;
+    --bg-light: #f5efe6;
+    --white: #fff;
+}
+
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Georgia' , serif;
+}
+
+body {
+    font-family: "Tahoma", sans-serif;
+    background-color: var(--bg-light);
+    color: var(--brown-dark);
+    line-height: 1.5;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+header{
+    background: #8b6b61;
+    color: white;
+    padding: 2rem 0;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0,0,0, 0.1);
+}
+
+.logo { font-size: 2.8rem;
+font-weight: bold;
+margin-bottom: 0.5rem;}
+
+.tagline { 
+    font-style: italic;
+    color: #d7ccc8;
+    font-size: 1.2rem 0;
+}
+
+
+nav {
+    background: #6d4c41;
+    padding: 1rem 0;
+}
+
+nav ul{
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    gap: 2rem;
+}
+nav a { 
+    color: white;
+    text-decoration:none ;
+    padding: 0.5rem 1.2rem;
+    border-radius: 20px;
+    transition: all 0.3s;
+}
+
+nav a:hover {
+    background: #8b6b61;
+    transform: translateY(-2px);
+}
+.LIEN {
+    display: flex;
+    justify-content: center;
+    background-color: var(--brown-dark);
+    padding: 12px 0;
+}
+
+.LIEN a {
+    color: var(--white);
+    text-decoration: none;
+    margin: 0 18px;
+    font-weight: bold;
+    font-size: 1.1em;
+    transition: 0.3s;
+}
+
+.LIEN a:hover {
+    color: var(--brown-light);
+}
+
+
+.page-links {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 22px;
+    margin: 30px auto;
+    max-width: 1100px;
+}
+
+.page-card {
+    background-color: var(--white);
+    border-radius: 12px;
+    box-shadow: 0 2px 9px rgba(0,0,0,0.15);
+    padding: 20px;
+    text-align: center;
+}
+
+.page-card h3 {
+    margin-bottom: 10px;
+}
+
+.page-card a {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 8px 12px;
+    background-color: var(--brown-dark);
+    color: var(--white);
+    text-decoration: none;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.page-card a:hover {
+    background-color: var(--brown-medium);
+}
+
+
+.books {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 22px;
+    margin: 20px auto 50px auto;
+    max-width: 1200px;
+}
+
+.book-card {
+    background-color: var(--white);
+    border-radius: 10px;
+    width: 220px;
+    padding: 15px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+.book-card:hover {
+    transform: translateY(-5px);
+}
+
+.book-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.book-card h3 {
+    margin: 10px 0 5px 0;
+    font-size: 1.1em;
+}
+
+.book-card p {
+    margin: 5px 0;
+    font-size: 0.9em;
+    color: var(--brown-medium);
+}
+
+.book-card .price {
+    font-weight: bold;
+    margin: 5px 0;
+}
+
+
+.buy-btn {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 8px 12px;
+    background-color: var(--brown-dark);
+    color: var(--white);
+    text-decoration: none;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.buy-btn:hover {
+    background-color: var(--brown-medium);
+}
+
+
+footer {
+    background: #5d4037;
+    color: white;
+    text-align: center;
+    padding: 2rem 0;
+    margin-top: 3rem;
+}
+.social-icons {
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      margin: 2rem 0;
+    }
+    
+    .social-icons a {
+      color: white;
+      font-size: 1.8rem;
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      background: rgba(255,255,255,0.1);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+      position: relative;
+      overflow: hidden;
+    }
+    
+    .social-icons a::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -100%;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);
+      transition: left 0.7s;
+    }
+    
+    .social-icons a:hover {
+      color: #d7a86e;
+      transform: translateY(-10px) scale(1.1);
+      box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3),
+                  0 0 30px rgba(215, 168, 110, 0.2);
+      background: rgba(255,255,255,0.15);
+    }
+    
+    .social-icons a:hover::before {
+      left: 100%;
+    }
+
+@media (max-width: 768px) {
+            nav ul {
+                flex-direction: column;
+                gap: 0.5rem;
+                align-items: center;
+            }
+            
+            .hero h1 {
+                font-size: 2.2rem;
+            }
+            
+            .quote-text {
+                font-size: 1.1rem;
+            }
+        }
+</style>
+<body>
+
+<header>
+        <div class="container">
+        <div class="logo">THE FAHS BOOKS</div>
+        <div class="tagline">Welcome to our site</div>
+
+</header>
+
+<nav>
+    <div class="container">
+        <ul>
+            <li><a href="Welcome.html">Home</a></li>
+            <li><a href="Mainphilo.html">Philosophy Books</a></li>
+            <li><a href="Fantasy Books.html">Fantasy Books</a></li>
+            <li><a href="Relegious.html">Relegious Books</a></li>
+            <li><a href="children books.html">Chlidren Books</a></li>
+        </ul>
+    </div>
+</nav>
+
+<nav class="LIEN">
+    <a href="Relegious.html">🏠  Relegious Books</a>
+    <a href="Aqeedah.html">📘 Aqeedah</a>
+    <a href="quran.html">📗 Quran & Sciences</a>
+    <a href="hadith.html">📙 Hadith & Fiqh</a>
+    <a href="seerah.html">📕 Seerah & History</a>
+</nav>
+
+<div class="books">
+
+<div class="book-card">
+            <img src="https://theislamicbookcafe.com/cdn/shop/files/20250607-114629.jpg?v=1749322056&width=1200" alt="Tafsir Ibn Kathir">
+            <h3>Tafsir Ibn Kathir</h3>
+            <p>Author: Imam Ismail Ibn Kathir </p>
+            <div class="price">18$</div>
+            <a href="https://wa.me/212772131418?text=Hello!%20Is%20this%20book%20available%20now?%20Bonjour!%20Ce%20livre%20est-il%20disponible%20maintenant?"  target="_blank" class="buy-btn">Buy Now</a>
+</div>
+
+<div class="book-card">
+            <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEghOZJ9C4EB5mPA6h3g25tK9S5MwTWpvIKCJkK--0CYH8ti_RL_0NHbAS2t32UuQQPq5Hayy4VaaNyChQyw9OfytylLwo-xlhuUZ7a-Ma-1ounIHsihztRlCap6pKGNuWkZmFZy6abR7gT-AZJ0Bu3i3Fvp6oCXl2ICXFK34So9nrqDBXLmE20xuw/w286-h400-rw/q313.jpg" alt="The Quranic Sciences">
+            <h3>The Quranic Sciences</h3>
+            <p>Author: al-Suyuti </p>
+            <div class="price">20$</div>
+            <a href="https://wa.me/212772131418?text=Hello!%20Is%20this%20book%20available%20now?%20Bonjour!%20Ce%20livre%20est-il%20disponible%20maintenant?"  target="_blank" class="buy-btn">Buy Now</a>
+</div>
+
+<div class="book-card">
+            <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjfxXBgTncByWJb4hzglA_VCpQvJg8HXsh6WcK6_KanfmiucMNigE1Bc-_brcaPdyxb-uK6A1ws_M6b-gMxSqotRhKIscI6tAwLcOBS3eFf1IFDKy8MoNI_7jEgt4QkGAp08kb_9MgT6GkbWZlJSnP6mtsbsmfKrRpF-qC_2vtPoVj-MqCyukS0yQ/w283-h400-rw/k1046.jpg" alt="Understanding the Quran">
+            <h3>Understanding the Quran</h3>
+            <p>Author:Mawlana Abul A'la Maududi  </p>
+            <div class="price">17$</div>
+            <a href="https://wa.me/212772131418?text=Hello!%20Is%20this%20book%20available%20now?%20Bonjour!%20Ce%20livre%20est-il%20disponible%20maintenant?"  target="_blank" class="buy-btn">Buy Now</a>
+</div>
+<div class="book-card">
+            <img src="https://i.pinimg.com/736x/77/f2/d6/77f2d66e432bc94570c575421ec17e8f.jpg" alt="Quran for Beginners">
+            <h3>Quran for Beginners</h3>
+            <p>Author: Saeed Ahmad</p>
+            <div class="price">16$</div>
+            <a href="https://wa.me/212772131418?text=Hello!%20Is%20this%20book%20available%20now?%20Bonjour!%20Ce%20livre%20est-il%20disponible%20maintenant?"  target="_blank" class="buy-btn">Buy Now</a>
+</div>
+        <div class="book-card">
+            <img src="https://i.pinimg.com/1200x/42/15/9d/42159d64ad3878a7e82737ad5d9ba706.jpg" alt="Tafsir al-Jalalayn">
+            <h3>Tafsir al-Jalalayn</h3>
+            <p>Author: Jalal ad-Din al-Mahalli</p>
+            <div class="price">35.8$</div>
+            <a href="https://wa.me/212772131418?text=Hello!%20Is%20this%20book%20available%20now?%20Bonjour!%20Ce%20livre%20est-il%20disponible%20maintenant?"  target="_blank" class="buy-btn">Buy Now</a>
+</div>
+        <div class="book-card">
+            <img src="https://i.pinimg.com/736x/4a/3b/83/4a3b834ee79a2020b785ab6af929d3e2.jpg" alt="Stories from the Quran">
+            <h3>Stories from the Quran</h3>
+            <p>Author: Muhammad Harun</p>
+            <div class="price">50$</div>
+            <a href="https://wa.me/212772131418?text=Hello!%20Is%20this%20book%20available%20now?%20Bonjour!%20Ce%20livre%20est-il%20disponible%20maintenant?"  target="_blank" class="buy-btn">Buy Now</a>
+    </div>
+ </div>
+ <footer>
+    <div> 
+        <div class="logo"  style="font-size: 2rem; margin-bottom: 1rem;">THE FAHS BOOKS</div>
+        <p>Thank you for your visite</p>
+        <div class="social-icons">
+            <a href="#"><i class="fab fa-twitter"></i></a>
+             <a href="https://www.facebook.com/profile.php?id=100077493904053"><i class="fab fa-facebook"></i></a>
+             <a href="https://www.instagram.com/rimirimi5505?igsh=Y3RuamU0YWg0MDFl"><i class="fab fa-instagram"></i></a>
+             <a href="tel:+212645-831340"><i class="fab fa-whatsapp"></i></a>
+        </div>
+        <p>&copy;2025 THE FAHS BOOKS . ALL rights reserved</p>
+    </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>fantasy books</title>
+</head>
+<link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.6.3/css/all.css">
+<style>
+    body{
+   border: none;
+   color: rgba(255,255 255, 0, 4);
+   padding: 0px;
+   text-align: center;
+   text-decoration: none;
+   font-size: 16px;
+   cursor: pointer;
+   border-radius: 5px;
+   margin: 0;
+   background-color: #b5ac9f;
+   font-family: Arial, sans-serif;
+}
+.heady{
+  max-width: 1200;
+  margin: 0 auto;
+  padding:0 20px ;
+}
+header{
+  background: #481010;
+  color: white;
+  padding: 2rem 0;
+  text-align:center ;
+ 
+  
+}
+.logo{
+  font-size: 2.8rem;
+  font-weight:bold ;
+  margin-bottom: 0.5rem;
+      
+  
+}
+.tagline{
+  font-style: italic;
+  color: #d7ccc8;
+  font-size: 1.2rem;
+
+}
+nav {
+
+ background: #8d6d48 ;
+ padding: 1rem 0;
+}
+
+nav ul {
+ display: flex;
+ justify-content: center;
+ list-style: none;
+ gap: 2rem;
+}
+
+nav a {
+ color: white;
+ text-decoration: none;
+ padding: 0.5rem 1.2rem;
+ border-radius: 20px;
+ transition: all 0.3s;
+}
+
+nav a:hover {
+ background: #8b6b61;
+ transform: translateY(-2px);
+}
+section{
+    margin-top: 20px;
+    padding: 0;
+    border: 0;
+}
+.h1{
+  background-color:#b5ac9f ;
+  color: #481010;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.h1 img {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;        
+  object-fit: cover;            
+  border: 3px solid rgba(255,255,255,0.7);
+  box-shadow: 0 0 12px rgba(0,0,0,0.4); 
+  transition: transform 0.3s;
+}
+span {
+  font-size: 20px;
+  font-weight: 600;
+}
+.h1 img:hover {
+  transform: scale(1.07);
+}
+.book-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.book-card {
+  margin-top: 20px;
+  background-color:transparent;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  width: 200px;
+  padding: 15px;
+  transition: transform 0.3s;
+}
+
+.book-card:hover {
+  transform: scale(1.05);
+}
+
+.book-card img {
+  width: 100%;
+  border-radius: 5px;
+}
+
+.book-card h2 {
+  font-size: 18px;
+  margin: 10px 0 5px;
+}
+
+.book-card p {
+  font-size: 14px;
+  color: #000;
+}
+footer {
+  background: #5d4037;
+  color: white;
+  text-align: center;
+  padding: 2rem 0;
+  margin-top: 3rem;
+ }
+.container{
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+.logo{
+    font-size: 2.8rem;
+    font-weight: bold;
+    margin-bottom: 0.5rem;
+    width: 100%;
+}    
+   .social-icons {
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      margin: 2rem 0;
+    }
+    
+    .social-icons a {
+      color: white;
+      font-size: 1.8rem;
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      background: rgba(255,255,255,0.1);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+      position: relative;
+      overflow: hidden;
+    }
+    
+    .social-icons a::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -100%;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);
+      transition: left 0.7s;
+    }
+    
+    .social-icons a:hover {
+      color: #d7a86e;
+      transform: translateY(-10px) scale(1.1);
+      box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3),
+                  0 0 30px rgba(215, 168, 110, 0.2);
+      background: rgba(255,255,255,0.15);
+    }
+    
+    .social-icons a:hover::before {
+      left: 100%;
+    }
+button{
+  background-color: #72420b;
+  color: #b5ac9f;
+  border-radius: 30px;
+  height: 40px;
+}
+button:hover{
+  background-color: #481010;
+  color: #b5ac9f;
+}
+.buy-btn{
+            color: rgb(255, 244, 244);
+            cursor: pointer;
+            font-weight: 600;
+            width: 100%;
+            transition: background-color 0.3s;
+            text-decoration: none;
+            display: inline-block;
+            text-align: center;
+}
+@media (max-width: 768px) {
+            nav ul {
+                flex-direction: column;
+                gap: 0.5rem;
+                align-items: center;
+            }
+            
+            .hero h1 {
+                font-size: 2.2rem;
+            }
+            
+            .quote-text {
+                font-size: 1.1rem;
+            }
+        }
+
+</style>
+<body>
+ <header>
+    <div class="heady">
+       <div class="logo"> THE FAHS BOOKS </div>
+       <div class="tagline"> Welcome to our site</div>
+    </div>
+  </header>
+  <nav>
+    <div class="heady">
+      <ul>
+        <li><a href="welcome.html"> Home</a></li>
+        <li><a href="Mainphilo.html"> Phylosophy Books</a></li>
+        <li><a href="Fantasy Books.html">Fantasy Books</a></li>
+        <li><a href="Relegious.html"> Relegious Books</a></li>
+        <li><a href="children books.html"> Children Books</a></li>
+      </ul>
+    </div>
+ </nav>
+    <section>
+        <div class="h1">
+                <img src="https://i.pinimg.com/736x/33/c7/21/33c721604bd0d1efc4eee934a37624fc.jpg"  alt="Tolkien Photograph." title="Tolkien Photograph.">
+                <span>J.R.R. Tolkien.</span>
+        </div>
+        <div class="book-container">
+    <div class="book-card">
+      <img src="https://i.pinimg.com/736x/5b/db/6b/5bdb6bf7e2b394e945f8a7702d3ff067.jpg" alt="The hobbit">
+    <h2>The hobbit</h2>
+    <p><h4>46.00 $</h4></p>
+    <button>
+     <a href="https://wa.me/212772131418" class="buy-btn" target="_blank">
+     Buy the book
+     </a>
+    </button>
+   </div>
+     
+   <div class="book-card">
+      <img src="https://i.pinimg.com/736x/04/25/df/0425dff8ffb867badd0313ed7278aa1f.jpg" alt="the two towers">
+    <h2>The two towers</h2>
+    <p><h4>38.589 $</h4></p>
+    <button>
+     <a href="https://wa.me/212772131418" class="buy-btn" target="_blank">
+     Buy the book
+    </a>
+    </button>
+   </div>
+     <div class="book-card">
+       <img src="https://i.pinimg.com/736x/b3/20/dd/b320dd4f228d97b25cca03dff2e17206.jpg" alt="The return of the king">
+      <h2>The return of the king</h2>
+      <p><h4>39.56 $</h4></p>
+     <button>
+     <a href="https://wa.me/212772131418" class="buy-btn">
+      Buy the book
+     </a>
+     </button>
+  </div>
+
+  <div class="book-card">
+      <img src="https://i.pinimg.com/736x/31/a4/e8/31a4e8c85f27eb7e2dc46662d63d27fb.jpg" alt="the fellowship of the ring book">
+    <h2>The fellowship of the ring book</h2>
+    <p><h4>57.00 $</h4></p>
+    <button>
+     <a href="https://wa.me/212772131418" class="buy-btn" target="_blank">
+     Buy the book
+    </a>
+    </button>
+   </div>
+
+  <div class="book-card">
+       <img src="https://i.pinimg.com/1200x/c5/c9/cc/c5c9cc6f6c8c7d060a1e45f6099ef9d3.jpg" alt="the silmarillion ">
+      <h2>The silmarillion</h2>
+      <p><h4>38.90 $</h4></p>
+     <button>
+     <a href="https://wa.me/212772131418" class="buy-btn" target="_blank">
+      Buy the book
+     </a>
+     </button>
+  </div>
+
+  <div class="book-card">
+       <img src="https://i.pinimg.com/1200x/ec/0b/5a/ec0b5a2373bceccb14f5d5fddc9dd415.jpg" alt="Unfinished Tales">
+      <h2>Unfinished Tales</h2>
+      <p><h4>56.987 $</h4></p>
+     <button>
+     <a href="https://wa.me/212772131418" class="buy-btn" target="_blank">
+      Buy the book
+     </a>
+     </button>
+  </div>
+
+  <div class="book-card">
+       <img src="https://i.pinimg.com/736x/e9/1d/71/e91d719b8c5d2c034c83fe577bfafadc.jpg" alt="The Children of Húrin">
+      <h2>The Children of Húrin</h2>
+      <p><h4>38.584 $</h4></p>
+     <button>
+     <a href="https://wa.me/212772131418" class="buy-btn" target="_blank">
+      Buy the book
+     </a>
+     </button>
+  </div>
+
+  <div class="book-card">
+       <img src="https://i.pinimg.com/1200x/91/2e/1c/912e1c9ac6b361fc981c7ac3cf501581.jpg" alt="Beren and Lúthien">
+      <h2>Beren and Lúthien</h2>
+      <p><h4>63.00 $</h4></p>
+     <button>
+     <a href="https://wa.me/212772131418" class="buy-btn" target="_blank">
+      Buy the book
+     </a>
+     </button>
+  </div>
+
+  <div class="book-card">
+       <img src="https://i.pinimg.com/1200x/52/ba/1f/52ba1f58a8eed0ef59f35ff8ffd737df.jpg" alt="The Fall of Gondolin">
+      <h2>The Fall of Gondolin</h2>
+      <p><h4>63.840 $</h4></p>
+     <button>
+     <a href="https://wa.me/212772131418" class="buy-btn" target="_blank">
+      Buy the book
+     </a>
+     </button>
+  </div>
+
+  <div class="book-card">
+       <img src="https://i.pinimg.com/736x/d4/ff/ca/d4ffca188a64c2845a2a7540f5277052.jpg" alt="Tales from the Perilous Realm">
+      <h2>Tales from the Perilous Realm</h2>
+      <p><h4>45.873 $</h4></p>
+     <button>
+     <a href="https://wa.me/212772131418" class="buy-btn" target="_blank">
+      Buy the book
+     </a>
+     </button>
+  </div>
+
+  </div>
+ </section>
+</body>
+<footer>
+ <div class="container">
+   <div class="logo" style="font-size: 2rem; margin-bottom: 1rem;">THE FAHS BOOKS</div>
+   <p>Thank you for  your visite </p>
+   <div class="social-icons">
+     <a href="#"><i class="fab fa-twitter"></i></a>
+     <a href="https://www.facebook.com/profile.php?id=100077493904053"><i class="fab fa-facebook"></i></a>
+     <a href="https://www.instagram.com/rimirimi5505?igsh=MWxnazU0MWM0Y3h1ZA=="><i class="fab fa-instagram"></i></a>
+     <a href="tel:+212645-831340"><i class="fab fa-whatsapp"></i></a>
+    </div>
+    <p>&copy; 2025 THE FAHS BOOKS . All rights reserved.</p>
+ </div>
+</footer>
+</html>

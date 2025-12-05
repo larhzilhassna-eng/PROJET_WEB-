@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>THE FAHS BOOKS Store</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Georgia', serif;
+        }
+        
+        body {
+            background: #f5f1e8;
+            color: #4a3520;
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        header {
+            background: #8b6b61;
+            color: white;
+            padding: 2rem 0;
+            text-align: center;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+        
+        .logo {
+            font-size: 2.8rem;
+            font-weight: bold;
+            margin-bottom: 0.5rem;
+        }
+        
+        .tagline {
+            font-style: italic;
+            color: #d7ccc8;
+            font-size: 1.2rem;
+        }
+        nav {
+            background: #6d4c41;
+            padding: 1rem 0;
+        }
+        
+        nav ul {
+            display: flex;
+            justify-content: center;
+            list-style: none;
+            gap: 2rem;
+        }
+        
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 0.5rem 1.2rem;
+            border-radius: 20px;
+            transition: all 0.3s;
+        }
+        
+        nav a:hover {
+            background: #8b6b61;
+            transform: translateY(-2px);
+        }
+        .hero {
+            text-align: center;
+            padding: 4rem 0;
+            background: linear-gradient(rgba(139,107,97,0.8), rgba(109,76,65,0.8)), 
+                        url('https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80') center/cover;
+            color: white;
+            margin: 2rem 0;
+            border-radius: 10px;
+        }
+        
+        .hero h1 {
+            font-size: 2.8rem;
+            margin-bottom: 1rem;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        
+        .hero p {
+            font-size: 1.3rem;
+            margin-bottom: 2rem;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        .section {
+            padding: 3rem 0;
+        }
+        
+        .section-title {
+            text-align: center;
+            margin-bottom: 2rem;
+            font-size: 2.2rem;
+            color: #6d4c41;
+            position: relative;
+        }
+        .quotes-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+        
+        .quote-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            border-left: 4px solid #d7a86e;
+            transition: transform 0.3s;
+        }
+        
+        .quote-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .quote-text {
+            font-size: 1.3rem;
+            font-style: italic;
+            margin-bottom: 1rem;
+            color: #5d4037;
+            line-height: 1.7;
+        }
+        
+        .quote-author {
+            font-weight: bold;
+            color: #8b6b61;
+            text-align: right;
+        }
+        .authors {
+            background: #efebe9;
+            border-radius: 10px;
+            padding: 3rem 2rem;
+        }
+        
+        .authors-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+        }
+        
+        .author-card {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 10px;
+            cursor: pointer;
+            text-align: center;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            transition: all 0.3s;
+        }
+        
+        .author-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+        }
+        
+        .author-img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin: 0 auto 1rem;
+            border: 3px solid #d7a86e;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+        
+        .author-name {
+            font-weight: bold;
+            color: #5d4037;
+            margin-bottom: 0.5rem;
+            font-size: 1.2rem;
+        }
+        
+        .author-era {
+            color: #8b6b61;
+            font-style: italic;
+        }
+        .daily-quote {
+            background: linear-gradient(135deg, #8b6b61, #6d4c41);
+            color: white;
+            padding: 2.5rem;
+            border-radius: 10px;
+            text-align: center;
+            margin: 2rem 0;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+        }
+        
+        .daily-quote .quote-text {
+            font-size: 1.5rem;
+            color: white;
+            margin-bottom: 1.5rem;
+        }
+        
+        .daily-quote .quote-author {
+            color: #d7ccc8;
+        }
+        footer {
+            background: #5d4037;
+            color: white;
+            text-align: center;
+            padding: 2rem 0;
+            margin-top: 3rem;
+        }
+    .social-icons {
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      margin: 2rem 0;
+    }
+    
+    .social-icons a {
+      color: white;
+      font-size: 1.8rem;
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      background: rgba(255,255,255,0.1);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+      position: relative;
+      overflow: hidden;
+    }
+    
+    .social-icons a::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -100%;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);
+      transition: left 0.7s;
+    }
+    
+    .social-icons a:hover {
+      color: #d7a86e;
+      transform: translateY(-10px) scale(1.1);
+      box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3),
+                  0 0 30px rgba(215, 168, 110, 0.2);
+      background: rgba(255,255,255,0.15);
+    }
+    
+    .social-icons a:hover::before {
+      left: 100%;
+    }
+      
+        
+        @media (max-width: 768px) {
+            nav ul {
+                flex-direction: column;
+                gap: 0.5rem;
+                align-items: center;
+            }
+            
+            .hero h1 {
+                font-size: 2.2rem;
+            }
+            
+            .quote-text {
+                font-size: 1.1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo"> THE FAHS BOOKS</div>
+            <div class="tagline">Welcome to our site </div>
+        </div>
+    </header>
+    <nav>
+        <div class="container">
+            <ul>
+                <li><a href="welcome.html">Home</a></li>
+                <li><a href="Mainphilo.html">Philosophy Books </a></li>
+                <li><a href="Fantasy Books.html">Fantasy Books </a></li>
+                <li><a href="Relegious.html">Relegious Books </a></li>
+                <li><a href="children books.html">Children Books </a></li>
+            </ul>
+        </div>
+    </nav>
+    <section class="hero">
+        <div class="container">
+            <h1>Timeless Wisdom for Modern Life</h1>
+            <p>Discover profound quotes that will inspire and transform your perspective</p>
+        </div>
+    </section>
+    
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">Inspiring Philosophy Quotes</h2>
+            <div class="quotes-grid">
+                <div class="quote-card">
+                    <div class="quote-text">"The unexamined life is not worth living."</div>
+                    <div class="quote-author">- Socrates</div>
+                </div>
+                <div class="quote-card">
+                    <div class="quote-text">"It is not that we have a short time to live, but that we waste a lot of it."</div>
+                    <div class="quote-author">- Seneca</div>
+                </div>
+                <div class="quote-card">
+                    <div class="quote-text">"He who has a why to live for can bear almost any how."</div>
+                    <div class="quote-author">- Friedrich Nietzsche</div>
+                </div>
+                <div class="quote-card">
+                    <div class="quote-text">"The happiness of your life depends upon the quality of your thoughts."</div>
+                    <div class="quote-author">- Marcus Aurelius</div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="section authors">
+        <div class="container">
+            <h2 class="section-title">Famous Philosophers</h2>
+            <div class="authors-grid">
+                <div class="author-card">
+                    <a href="FYODOR.html"><img src="https://th.bing.com/th/id/R.27d036f1c7d8851fa1bf4c6f59ee73f4?rik=0RUNL6kAvIHoDg&pid=ImgRaw&r=0" alt="" class="author-img">
+                    <div class="author-name">FYODOR DOSTOYEVSKY</div></a>
+                </div>
+                <div class="author-card">
+                    <a href="FRANZ.html"><img src="https://tse2.mm.bing.net/th/id/OIP.BBKjitbIbW-uxZ2zTNxQcgHaKx?rs=1&pid=ImgDetMain&o=7&rm=3" alt="" class="author-img">
+                    <div class="author-name">FRANZ KAFKA</div></a>
+                </div>
+                <div class="author-card">
+                    <a href="ALBERT.html"><img src="https://tse2.mm.bing.net/th/id/OIP.jZkDQp-AFgHxXEYfy4GScAHaE9?rs=1&pid=ImgDetMain&o=7&rm=3" alt="" class="author-img">
+                    <div class="author-name">ALBERT CAMUS</div></a>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <div class="container">
+        <div class="daily-quote">
+            <div class="quote-text">"The only true wisdom is in knowing you know nothing."</div>
+            <div class="quote-author">- Socrates</div>
+        </div>
+    </div>
+    <footer>
+        <div class="container">
+            <div class="logo" style="font-size: 2rem; margin-bottom: 1rem;">THE FAHS BOOKS</div>
+            <p>Thank you for  your visite </p>
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="https://www.facebook.com/profile.php?id=100077493904053"><i class="fab fa-facebook"></i></a>
+                <a href="https://www.instagram.com/rimirimi5505?igsh=MWxnazU0MWM0Y3h1ZA=="><i class="fab fa-instagram"></i></a>
+                <a href="tel:+212645-831340"><i class="fab fa-whatsapp"></i></a>
+            </div>
+            <p>&copy; 2025 THE FAHS BOOKS . All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

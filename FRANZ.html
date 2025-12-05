@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAHSBOOKS Store</title>
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.6.3/css/all.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Georgia',serif;
+        }
+        
+        body {
+            background-color: #f8f9fa;
+            color: #0d4209;
+            line-height: 1;
+        }
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        header {
+            background:#18501f ;
+            color: white;
+            padding: 2rem 0;
+            text-align: center;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+        .logo {
+            font-size: 2.8rem;
+            font-weight: bold;
+            margin-bottom: 0.5rem;
+        }
+        .tagline {
+            font-style: italic;
+            color: #d7ccc8;
+            font-size: 1.2rem;
+        }
+        nav {
+            background:#1d6026;
+            padding: 1rem 0;
+        }
+        nav ul {
+            display: flex;
+            justify-content: center;
+            list-style: none;
+            gap: 2rem;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 0.5rem 1.2rem;
+            border-radius: 20px;
+            transition: all 0.3s;
+        }
+        nav a:hover {
+            background: #6e9b71;
+            transform: translateY(-2px);
+        }
+        
+        .conte {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        .hero {
+            background: linear-gradient(135deg, #496649, #1b8b28);
+            color: rgb(240, 236, 233);
+            padding: 2px 0 ;
+            text-align: left;
+            margin-bottom: 50px;
+        }
+        .hero img{
+            border-radius: 50%;
+            text-align: center;
+            width: auto;
+            height: 180px;
+        }
+        .hero h1 {
+
+            font-style: italic;
+            font-size: 16px;
+            margin-bottom: 5px;
+        }
+        
+        .hero p {
+            font-style: italic;
+            font-size: 14px;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        .book-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 25px;
+            margin-bottom: 40px;
+        }
+        .book-card1{
+            background-color: rgb(255, 255, 255);
+            border-radius: 5px;
+            overflow: hidden;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .book-card1 img{
+            width: auto;
+            height: 200px;
+        }
+        
+        .book-card2 {
+            background-color: white;
+            border-radius: 5px;
+            overflow: hidden;
+            box-shadow:  0 4px 8px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .book-card2 img{
+            width: auto;
+            height: 200px;
+        }
+        .book-card3{
+            background-color: white;
+            border-radius: 5px;
+            overflow: hidden;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .book-card3 img{
+            width:auto ;
+            height: 200px;
+        }
+        .booh-card4{
+            background-color: white;
+            border-radius: 5px;
+            overflow: hidden;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .book-card4 img{
+            width: auto;
+            height: 200px;
+        }
+        .book-card5{
+            background-color: white;
+            border-radius: 5px;
+            overflow: hidden;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .book-card5 img{
+            width: auto;
+            height: 200px;
+        }
+        .book-card6{
+            background-color: white;
+            border-radius: 5px;
+            overflow: hidden;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .book-card6 img{
+            width: auto;
+            height: 200px;
+        }
+        .book-card7{
+            background-color: white;
+            border-radius: 5px;
+            overflow: hidden;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .book-card7 img{
+            width: auto;
+            height: 200px;
+        }
+        .book-card8{
+            background-color: white;
+            border-radius: 5px;
+            overflow: hidden;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s box-shadow 0.3s;
+        }
+        .book-card8 img{
+            width: auto;
+            height: 200px;
+        }
+        .book-card9{
+            background-color: white;
+            border-radius: 5px;
+            overflow: hidden;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s box-shadow 0.3s;
+        }
+        .book-card9 img{
+            width: auto;
+            height: 200px;
+        }
+        .book-card1:hover{
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+            transform:scale(1.05);
+        }
+        .book-card2:hover{
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+            transform:scale(1.05);
+        }
+        .book-card3:hover{
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+            transform:scale(1.05);
+        }
+        .book-card4:hover{
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+            transform:scale(1.05);
+        }
+        .book-card5:hover{
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+            transform:scale(1.05);
+        }
+        .book-card6:hover{
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+            transform:scale(1.05);
+        }
+        .book-card7:hover{
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+            transform:scale(1.05);
+        }
+        .book-card8:hover{
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+            transform:scale(1.05);
+        }
+        .book-card9:hover{
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+            transform:scale(1.05);
+        }
+        .book-cover {
+            height: 200px;
+            width:150px;
+            background-color: #e0e0e0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #ffffff;
+            font-size: 14px;
+            text-align: center;
+            padding: 15px;
+        }
+        .book-details {
+            padding: 20px;
+        }
+        .book-title {
+            font-weight: 600;
+            font-size: 18px;
+            margin-bottom: 8px;
+            color: #012407;
+        }
+        
+        .book-author {
+            color: #154215;
+            font-size: 14px;
+            margin-bottom: 10px;
+        }
+        
+        .book-meta {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-bottom: 15px;
+        }
+        
+        .series-badge {
+            background-color: #337c37;
+            color: white;
+            font-size: 12px;
+            padding: 3px 10px;
+            border-radius: 12px;
+        }
+        
+        .book-format {
+            font-size: 14px;
+            color: #f9ffff;
+        }
+        
+        .book-price {
+            font-weight: 700;
+            font-size: 20px;
+            color: #001808;
+            margin-bottom: 15px;
+        }
+        
+        .add-to-cart {
+            background-color: #0c4b1a;
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 4px;
+            cursor: pointer;
+            font-weight: 600;
+            width: 100%;
+            transition: background-color 0.3s;
+            text-decoration: none;
+            display: inline-block;
+            text-align: center;
+        }
+        
+        .add-to-cart:hover {
+            background-color: #489246;
+        }
+        footer {
+            background:#18501f;
+            color: white;
+            text-align: center;
+            padding: 2rem 0;
+            margin-top: 3rem;
+        }
+        .social-icons {
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      margin: 2rem 0;
+    }
+    .social-icons a {
+      color: white;
+      font-size: 1.8rem;
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      background: rgba(255,255,255,0.1);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+      position: relative;
+      overflow: hidden;
+    }
+    
+    .social-icons a::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -100%;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);
+      transition: left 0.7s;
+    }
+    
+    .social-icons a:hover {
+      color: #d7a86e;
+      transform: translateY(-10px) scale(1.1);
+      box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3),
+                  0 0 30px rgba(215, 168, 110, 0.2);
+      background: rgba(255,255,255,0.15);
+    }
+    
+    .social-icons a:hover::before {
+      left: 100%;
+    } 
+       
+        @media (max-width: 768px) {
+            .book-list {
+                grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            }
+            
+            .hero h1 {
+                font-size: 28px;
+            }
+            
+            .hero p {
+                font-size: 16px;
+            }
+            
+            .header-content {
+                flex-direction: column;
+                gap: 15px;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .book-list {
+                grid-template-columns: 1fr;
+            }
+        }
+         @media (max-width: 768px) {
+            nav ul {
+                flex-direction: column;
+                gap: 0.5rem;
+                align-items: center;
+            }
+            
+            .hero h1 {
+                font-size: 2.2rem;
+            }
+            
+            .quote-text {
+                font-size: 1.1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo"> THE FAHS BOOKS</div>
+            <div class="tagline">Welcome to our site </div>
+        </div>
+    </header>
+    <nav>
+        <div class="container">
+            <ul>
+                <li><a href="Welcome.html">Home</a></li>
+                <li><a href="Mainphilo.html">Philosophy Books </a></li>
+                <li><a href="Fantasy Books.html">Fantasy Books </a></li>
+                <li><a href="Relegious.html">Relegious Books </a></li>
+                <li><a href="children books.html">Children Books </a></li>
+            </ul>
+        </div>
+    </nav>
+    <section class="hero">
+        <div class="conte">
+            <table>
+                <tr>
+                    <td>
+                        <img src="https://tse2.mm.bing.net/th/id/OIP.BBKjitbIbW-uxZ2zTNxQcgHaKx?rs=1&pid=ImgDetMain&o=7&rm=3" alt="">
+                    </td>
+                    <td>
+                        <h1><u>FRANZ KAFKA </u></h1><br>
+                        <p>A German writer  
+                        Born on July 3, 1883 in Prague
+                        Passed away on Jun 3, 1924 at the age of 40 
+                        </p><br> 
+                        <p>And this are his most famous works : <br><br> -"The Metamorphosis"<br> <br> -"The Castle " <br><br> -"Letter to His Father "</p>
+                    </td>
+                </tr>
+            </table>
+        </div>
+    </section>
+    <section class="conte" id="books">
+        <div class="book-list">
+            <div class="book-card1">
+                <div class="book-cover"><img src="https://images.booksense.com/images/150/607/9798699607150.jpg" alt="">
+                </div>
+                <div class="book-details">
+                    <div class="book-title">The Metamorphosis</div>
+                    <div class="book-author">by FRANZ KAFKA</div>
+                    <div class="book-price">$40.00</div>
+                    <a href="https://wa.me/212772131418?text=I%20want%20to%20buy%20this%20book.%20The%20Metamorphosis%20." class="add-to-cart">Cantact us </a>
+                </div>
+            </div>
+            <div class="book-card2"><div class="book-cover">
+                <img src="https://literariness.org/wp-content/uploads/2022/10/71viDxFiY6L.jpeg" alt="">
+                </div>
+                <div class="book-details">
+                    <div class="book-title">The Castle </div>
+                    <div class="book-author">by FRANZ KAFKA</div>
+                    <div class="book-price">$30.00</div>
+                    <a href="https://wa.me/212772131418?text=I%20want%20to%20buy%20this%20book.%20The%20Castle%20." class="add-to-cart">Cantact us </a>
+                </div>
+            </div>
+            <div class="book-card3">
+                <div class="book-cover">
+                    <img src="https://images-eu.ssl-images-amazon.com/images/I/3184qNHvjhL.jpg" alt="">
+                </div>
+                <div class="book-details">
+                    <div class="book-title">The Trial </div>
+                    <div class="book-author">by FRANZ KAFKA </div>
+                    <div class="book-price">$19.99</div>
+                    <a href="https://wa.me/212772131418?text=I%20want%20to%20buy%20this%20book.%20The%20Trial%20." class="add-to-cart">Cantact us </a>
+                </div>
+            </div>
+            <div class="book-card4">
+                <div class="book-cover">
+                    <img src="https://tse1.mm.bing.net/th/id/OIP.ZklY_Ho_WJeVRWvTkdzeugAAAA?rs=1&pid=ImgDetMain&o=7&rm=3" alt="">
+                </div>
+                <div class="book-details">
+                    <div class="book-title">The Man Who Disappeard </div>
+                    <div class="book-author">by FRANZ KAFKA </div>
+                    <div class="book-price">$35.99</div>
+                    <a href="https://wa.me/212772131418?text=I%20want%20to%20buy%20this%20book.%20The%20Man%20Who%20Disappeard." class="add-to-cart">Cantact us </a>
+                </div>
+            </div>
+            <div class="book-card5">
+                <div class="book-cover">
+                    <img src="https://covers.openlibrary.org/b/id/9263952-L.jpg" alt="">
+                </div>
+                <div class="book-details"> 
+                    <div class="book-title">Letter to His Father  </div>
+                    <div class="book-author"> by FRANZ KAFKA </div>
+                    <div class="book-price"> $20.00 </div>
+                    <a href="https://wa.me/212772131418?text=I%20want%20to%20buy%20this%20book.%20Letter%20to%20His%20Father%20 ." class="add-to-cart">Cantact us </a>
+                </div>
+            </div>
+            <div class="book-card6">
+                <div class="book-cover">
+                    <img src="https://www.aliceandbooks.com/covers/A_Hunger_Artist-Franz_Kafka-md.png" alt="">
+                </div>
+                <div class="book-details"> 
+                    <div class="book-title">A Hunger Artist </div>
+                    <div class="book-author"> by FRANZ KAFKA </div>
+                    <div class="book-price"> $40 </div>
+                    <a href="https://wa.me/212772131418?text=I%20want%20to%20buy%20this%20book.%20A%20Hunger%20Artist%20." class="add-to-cart">Cantact us </a>
+                </div>
+            </div>
+            <div class="book-card7">
+                <div class="book-cover">
+                    <img src="https://m.media-amazon.com/images/I/51Sv3nNamsL._SY445_SX342_.jpg" alt="">
+                </div>
+                <div class="book-details"> 
+                    <div class="book-title">The Judgement </div>
+                    <div class="book-author"> by FRANZ KAFKA </div>
+                    <div class="book-price"> $29.99 </div>
+                    <a href="https://wa.me/212772131418?text=I%20want%20to%20buy%20this%20book.%20The%20Judgement%20." class="add-to-cart">Cantact us </a>
+                </div>
+            </div>
+            <div class="book-card8">
+                <div class="book-cover">
+                    <img src="https://m.media-amazon.com/images/I/51p-nRkb8FL.jpg" alt="">
+                </div>
+                <div class="book-details"> 
+                    <div class="book-title">In The Penal Colony </div>
+                    <div class="book-author"> by FRANZ KAFKA </div>
+                    <div class="book-price"> $35.00 </div>
+                    <a href="https://wa.me/212772131418?text=I%20want%20to%20buy%20this%20book.%20In%20The%20Penal%20Colony%20." class="add-to-cart">Cantact us </a>
+                </div>
+            </div>
+            <div class="book-card9">
+                <div class="book-cover">
+                    <img src="https://lead.as15847.net/cache/image/600x600/0000/0001/14313.jpeg" alt="">
+                </div>
+                <div class="book-details"> 
+                    <div class="book-title"> Description d'un combat  </div>
+                    <div class="book-author"> by FRANZ KAFKA </div>
+                    <div class="book-price"> $9.99</div>
+                    <a href="https://wa.me/212772131418?text=I%20want%20to%20buy%20this%20book.%20Description%20d'un%20combat%20." class="add-to-cart">Cantact us </a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer>
+        <div class="container">
+            <div class="logo" style="font-size: 2rem; margin-bottom: 1rem;">THE FAHS BOOKS</div>
+            <p>Thank you for  your visite </p>
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="https://www.facebook.com/profile.php?id=100077493904053"><i class="fab fa-facebook"></i></a>
+                <a href="https://www.instagram.com/rimirimi5505?igsh=MWxnazU0MWM0Y3h1ZA=="><i class="fab fa-instagram"></i></a>
+                <a href="tel:+212645-831340"><i class="fab fa-whatsapp"></i></a>
+            </div>
+            <p>&copy; 2025 THE FAHS BOOKS . All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

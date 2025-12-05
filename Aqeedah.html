@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.6.3/css/all.css">
+<title>THE FAHS Books store</title>
+</head>
+<style>
+
+:root {
+    --brown-dark: #4e342e;
+    --brown-medium: #795548;
+    --brown-light: #d7ccc8;
+    --bg-light: #f5efe6;
+    --white: #fff;
+}
+
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Georgia' , serif;
+}
+
+body {
+    font-family: "Tahoma", sans-serif;
+    background-color: var(--bg-light);
+    color: var(--brown-dark);
+    line-height: 1.5;
+}
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+header{
+    background: #8b6b61;
+    color: white;
+    padding: 2rem 0;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0,0,0, 0.1);
+}
+.logo { font-size: 2.8rem;
+        font-weight: bold;
+        margin-bottom: 0.5rem;
+}
+
+.tagline { 
+    font-style: italic;
+    color: #d7ccc8;
+    font-size: 1.2rem 0;
+}
+
+
+nav {
+    background: #6d4c41;
+    padding: 1rem 0;
+}
+
+nav ul{
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    gap: 2rem;
+}
+nav a { 
+    color: white;
+    text-decoration:none ;
+    padding: 0.5rem 1.2rem;
+    border-radius: 20px;
+    transition: all 0.3s;
+}
+
+nav a:hover {
+    background: #8b6b61;
+    transform: translateY(-2px);
+}
+.LIEN {
+    display: flex;
+    justify-content: center;
+    background-color: var(--brown-dark);
+    padding: 12px 0;
+}
+
+.LIEN a {
+    color: var(--white);
+    text-decoration: none;
+    margin: 0 18px;
+    font-weight: bold;
+    font-size: 1.1em;
+    transition: 0.3s;
+}
+
+.LIEN a:hover {
+    color: var(--brown-light);
+}
+
+.page-card h3 {
+    margin-bottom: 10px;
+}
+
+.page-card a {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 8px 12px;
+    background-color: var(--brown-dark);
+    color: var(--white);
+    text-decoration: none;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.page-card a:hover {
+    background-color: var(--brown-medium);
+}
+
+
+.books {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 22px;
+    margin: 20px auto 50px auto;
+    max-width: 1200px;
+}
+
+.book-card {
+    background-color: var(--white);
+    border-radius: 10px;
+    width: 220px;
+    padding: 15px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+.book-card:hover {
+    transform: translateY(-5px);
+}
+
+.book-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.book-card h3 {
+    margin: 10px 0 5px 0;
+    font-size: 1.1em;
+}
+
+.book-card p {
+    margin: 5px 0;
+    font-size: 0.9em;
+    color: var(--brown-medium);
+}
+
+.book-card .price {
+    font-weight: bold;
+    margin: 5px 0;
+}
+
+
+.buy-btn {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 8px 12px;
+    background-color: var(--brown-dark);
+    color: var(--white);
+    text-decoration: none;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.buy-btn:hover {
+    background-color: var(--brown-medium);
+}
+
+footer {
+    background: #5d4037;
+    color: white;
+    text-align: center;
+    padding: 2rem 0;
+    margin-top: 3rem;
+}
+
+   .social-icons {
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      margin: 2rem 0;
+    }
+    
+    .social-icons a {
+      color: white;
+      font-size: 1.8rem;
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      background: rgba(255,255,255,0.1);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+      position: relative;
+      overflow: hidden;
+    }
+    
+    .social-icons a::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -100%;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);
+      transition: left 0.7s;
+    }
+    
+    .social-icons a:hover {
+      color: #d7a86e;
+      transform: translateY(-10px) scale(1.1);
+      box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3),
+                  0 0 30px rgba(215, 168, 110, 0.2);
+      background: rgba(255,255,255,0.15);
+    }
+    
+    .social-icons a:hover::before {
+      left: 100%;
+    }
+  
+</style>
+<body>
+
+<header>
+         <div class="container">
+        <div class="logo">THE FAHS BOOKS</div>
+        <div class="tagline">Welcome to our site</div>
+
+</header>
+<nav>
+    <div class="container">
+        <ul>
+            <li><a href="welcome.html">Home</a></li>
+            <li><a href="Mainphilo.html">Philosophy Books</a></li>
+            <li><a href="Fantasy Books.html">Fantasy Books</a></li>
+            <li><a href="Relegious.html">Relegious Books</a></li>
+            <li><a href="children books.html">Chlidren Books</a></li>
+        </ul>
+    </div>
+</nav>
+
+<nav class="LIEN">
+    <a href="Relegious.html">🏠 Relegious Books</a>
+    <a href="Aqeedah.html">📘 Aqeedah</a>
+    <a href="Quran.html">📗 Quran & Sciences</a>
+    <a href="Hadith.html">📙 Hadith & Fiqh</a>
+    <a href="seerah.html">📕 Seerah & History</a>
+</nav>
+<div class="books">
+<div class="book-card">
+                <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEidAMvKcS3v2V-EXn7dHMGN-KOdlbQ8KulPG-RCiUYP4IF3v1EVK0rPMMvi3SeIoxU_bLesgplgH9PILbJb1TLCN_j36MleaLPjXoCFBrfgASwcwTyj3JHUywH7pgkRP-qXHm71AjH7-g6w-bLGtNZhi19JQRucRYVwtWGGhLJJUfQRNnbCjPTOJP96/w290-h400-rw/m183.jpg" alt="شرح الأصول الثلاثة" >
+                <h3>شرح الأصول الثلاثة</h3>
+                <p>محمد بن عبد الوهاب  </p>
+                <div class="price">16.8$</div>
+                <a href="https://wa.me/212772131418?text=Hello!%20Is%20this%20book%20available%20now?%20Bonjour!%20Ce%20livre%20est-il%20disponible%20maintenant?"  target="_blank" class="buy-btn">Buy Now</a>
+</div>
+            <div class="book-card">
+                <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEih39EVZ06I99-C33c4B2BaSkxjqhnl6RVs_x0VgywkJOjtloKo3IjvZ3g_iEdMsRqXffuXvoVFxs5y7huRKrC4pSHGZenfK7Ecg2rYiZcxV5Up4Y3Cs_YV6GD5MYk8Th5nkTex9mkWQbgU3c9RwEweMtKMz54_GEDhszq_w0Be_d1mzARy9fcZzNVe/w400-h400-rw/et403.jpg" alt="رياض الصالحين">
+                <h3>العقيدة الواسطية</h3>
+                <p> شيخ الإسلام ابن تيمية</p>
+                <div class="price">12$</div>
+                <a href="https://wa.me/212772131418?text=Hello!%20Is%20this%20book%20available%20now?%20Bonjour!%20Ce%20livre%20est-il%20disponible%20maintenant?"  target="_blank" class="buy-btn">Buy Now</a>
+</div>
+            <div class="book-card">
+                <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjvwJXJNsTRphkz9TayQL-au4GCAIxRrKklkeyUUAWwtAzZZntRXB5ur10FnS9Y2_DoNJlQmGDc8rW1MWluKCV0qYNZa0AtZbiZ-O-yDMvYPCz5fncJAD7ANRheNGAnavedhQOoP1VRACF1vkHbIPUGpchgDq_AMiP3Gy4vxDV0fTG_85UDTMCGHBYL/s766/m195.jpg" alt="نواقض الإسلام">
+                <h3>نواقض الإسلام</h3>
+                <p>محمد بن عبد الوهاب</p>
+                <div class="price">25$</div>
+                <a href="https://wa.me/212772131418?text=Hello!%20Is%20this%20book%20available%20now?%20Bonjour!%20Ce%20livre%20est-il%20disponible%20maintenant?"  target="_blank" class="buy-btn">Buy Now</a>
+</div>
+            <div class="book-card">
+                <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj8zcE7kDl-XcJQ4FUADcGzJDKRWQa-d2W4GO9-2UTm7-nYCjojj14TwmHG6uG-sn2xMEis6ATGtQSO2Okl2uZ3wOaBJBSEmpkIoRUJqN_vSMyQh-lop_TV0-FVfy_7tgeSHJcYvxCYzV0ycXUBX6VtbhbuN3cP6aAl6-i38ojoRV8Kqsrg246O3ynA/s766/m191.jpg" alt="لمعة الاعتقاد الهادي إلى سبيل الرشاد">
+                <h3>لمعة الاعتقاد الهادي إلى سبيل الرشاد</h3>
+                <p> ابن قدامة المقدسي</p>
+                <div class="price">10$</div>
+                <a href="https://wa.me/212772131418?text=Hello!%20Is%20this%20book%20available%20now?%20Bonjour!%20Ce%20livre%20est-il%20disponible%20maintenant?"  target="_blank" class="buy-btn">Buy Now</a>
+            </div>
+            <div class="book-card">
+                <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEggYTL3iDieogBzUvBY_4zoGaZ9fksGkapPMGpy9BoYWtAZeEcGtsvF1q78_I6dw7BBqIuM9vooLNhsTLWJqsjz-VGX63YJcczHrWUdTzpIP7DmgB9__pqWtwTA575-RYIsTlTSDEIQkYTOQ1eJC_n3XG5A37jcwBwwNHO6icPQU_9BOPSkaQbiuU_R/w400-h400-rw/et406.jpg" alt="الفتوى الحموية الكبرى">
+                <h3>الفتوى الحموية الكبرى</h3>
+                <p> شيخ الإسلام ابن تيمية</p>
+                <div class="price">15.5$</div>
+                <a href="https://wa.me/212772131418?text=Hello!%20Is%20this%20book%20available%20now?%20Bonjour!%20Ce%20livre%20est-il%20disponible%20maintenant?"  target="_blank" class="buy-btn">Buy Now</a>
+</div>
+            <div class="book-card">
+                <img src="https://i.pinimg.com/736x/71/ff/61/71ff6184db596b9ef1c9516505331a78.jpg" alt="الجامع لأحكام الدين">
+                <h3>كتاب التوحيد</h3>
+                <p>محمد بن عبد الوهاب</p>
+                <div class="price">30$</div>
+                <a href="https://wa.me/212772131418?text=Hello!%20Is%20this%20book%20available%20now?%20Bonjour!%20Ce%20livre%20est-il%20disponible%20maintenant?"  target="_blank" class="buy-btn">Buy Now</a>
+</div>
+        </div>
+        <footer>
+    <div> 
+        <div class="logo"  style="font-size: 2rem; margin-bottom: 1rem;">THE FAHS BOOKS</div>
+        <p>Thank you for your visite</p>
+        <div class="social-icons">
+            <a href="#"><i class="fab fa-twitter"></i></a>
+             <a href="https://www.facebook.com/profile.php?id=100077493904053"><i class="fab fa-facebook"></i></a>
+             <a href="https://www.instagram.com/rimirimi5505?igsh=Y3RuamU0YWg0MDFl"><i class="fab fa-instagram"></i></a>
+             <a href="tel:+212645-831340"><i class="fab fa-whatsapp"></i></a>
+        </div>
+        <p>&copy;2025 THE FAHS BOOKS . ALL rights reserved</p>
+    </div>
+</footer>
+</body>
+</html>
